@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.3.0</title>
-      <pubDate>Mon, 07 Dec 2026 13:29:01 +0000</pubDate>
-      <sparkle:version>4</sparkle:version>
-      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <title>Kairos 0.4.0</title>
+      <pubDate>Mon, 07 Dec 2026 14:17:12 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Kairos'un ilk sürümü: Claude Code ve Codex'te seni bekleyen sohbetler kart destesi halinde; karttan cevap, akıllı filtreler, bağlantılı sohbetler, otomatik güncelleme.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.3.0/Kairos-0.3.0.zip" type="application/octet-stream" sparkle:edSignature="ypcIUQFJbzqf77cVc9o2iLdPfxyj3jTwlMvSMCd4xodVDtXCukx/izvKp8hF+Vz1aihuoqptXyN6zoJJzUpuCQ==" length="3518272" />
+      <description><![CDATA[<p>Claude'un sorularını Kairos'tan cevapla; izin/soru bekleyenler önde; okundu Claude'a da yansır; yeni öneri çipleri (İlerlet, Kaydet, Fikir al); en aşağı in butonu; çalışan sohbetler listesi.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.4.0/Kairos-0.4.0.zip" type="application/octet-stream" sparkle:edSignature="1sYSttQMZOlJDuAB/1Zg6BKifN909qkrk/72Ny7Hb5tQ4d2ZPcPZeY5XQCvE8OWes9GM29vQL5nJQLFGDcSGCQ==" length="3719762" />
     </item>
   </channel>
 </rss>
