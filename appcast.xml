@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.5.2</title>
-      <pubDate>Mon, 07 Dec 2026 17:52:26 +0000</pubDate>
-      <sparkle:version>8</sparkle:version>
-      <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+      <title>Kairos 0.5.3</title>
+      <pubDate>Mon, 07 Dec 2026 18:09:50 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Kairos çok daha az işlemci kullanıyor (yaklaşık %54'ten %1'e); yenile ikonu artık sadece sen yenileyince dönüyor.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.5.2/Kairos-0.5.2.zip" type="application/octet-stream" sparkle:edSignature="aeQX93ClWBjyRrP7lB2GSIMbFxkbTymlJzOagkQBwdjEJfmIpYDTo1PfIpdbd1q5aWLw+xilWlalNFObwSDgDg==" length="3788177" />
+      <description><![CDATA[<p>Okunmadı bırakılan kart artık hep sona gidiyor (iki sohbet arasında gidip gelme düzeldi); otomasyon çıktıları okunaklı; yazı kutusu ilk tıklamada hazır; kart son mesajdan açılıyor; Claude'un beklettiği öneri ve plan onayları öne geliyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.5.3/Kairos-0.5.3.zip" type="application/octet-stream" sparkle:edSignature="C8UAeWsiRuDVqT8F1tyYhdjVv0bmIHkJqoWjKG3+pQyZxCyRblJ+HtZcLQwUAgO1zkP6VQ3LOUNKb66rvtJ1AQ==" length="3802676" />
     </item>
   </channel>
 </rss>
