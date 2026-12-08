@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.2</title>
-      <pubDate>Tue, 08 Dec 2026 09:29:30 +0000</pubDate>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+      <title>Kairos 0.6.3</title>
+      <pubDate>Tue, 08 Dec 2026 09:32:22 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.6.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Kartlar sohbetin son halini gösteriyor, Yenile açık kartı da tazeliyor; karttaki sorular ✕ ile kapatılabiliyor.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.2/Kairos-0.6.2.zip" type="application/octet-stream" sparkle:edSignature="6bmtqu4dm1y49Zs6YOlftvhStYvtFv4R6u9vrbKTOfIHCh4Iotna4D+OUR6sHqkTFnQBTKfbke4t7Ul7NP2NDA==" length="4318645" />
+      <description><![CDATA[<p>Yazdığın ama göndermediğin mesaj artık görünüm ya da kart değiştirince kaybolmuyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.3/Kairos-0.6.3.zip" type="application/octet-stream" sparkle:edSignature="NN8EvJDq4c8SK+v8/TKCDxJ+BD++YI6wsDFNd/Mn4sSCtOwqocNvOLP94bX+7v1ZDXkya/RYy/7Uotw/YHidCA==" length="4328181" />
     </item>
   </channel>
 </rss>
