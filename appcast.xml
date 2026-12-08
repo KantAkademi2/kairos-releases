@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.12</title>
-      <pubDate>Tue, 08 Dec 2026 15:08:22 +0000</pubDate>
-      <sparkle:version>28</sparkle:version>
-      <sparkle:shortVersionString>0.6.12</sparkle:shortVersionString>
+      <title>Kairos 0.6.13</title>
+      <pubDate>Tue, 08 Dec 2026 15:18:10 +0000</pubDate>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>0.6.13</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Odak: Özet görünümü (varsayılan), sohbeti yanda açma, adlandırma, etiketle gruplama, arşiv ve toplu işlem</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.12/Kairos-0.6.12.zip" type="application/octet-stream" sparkle:edSignature="vpeNKhPmvA6LV/qWjjdj8ZjV/BNRjngbOLFj0u+nLmdlgwKmHtP1LNcYCftq7l6prmESJTEE8BWiJ128E0HZAQ==" length="5801335" />
+      <description><![CDATA[<p>Odak: yan panel açılırken titreme giderildi</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.13/Kairos-0.6.13.zip" type="application/octet-stream" sparkle:edSignature="y3pDTMWZ8UmBxVLLAB3G7GENwCC3XOQWWQOUk8v6RZvWL80Mfoc4ZJWqYRkWiAlDWZ8dj8KRCIs/QzBzrDuyBA==" length="5802498" />
     </item>
   </channel>
 </rss>
