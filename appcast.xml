@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.5.4</title>
-      <pubDate>Tue, 08 Dec 2026 08:38:17 +0000</pubDate>
-      <sparkle:version>10</sparkle:version>
-      <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
+      <title>Kairos 0.5.5</title>
+      <pubDate>Tue, 08 Dec 2026 08:41:30 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.5.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Öneri çipleri sadeleşti: İlerlet, Kaydet, Fikir al tek satırda, yana kaydırma yok; ⌘1 / ⌘2 / ⌘3 ile seç.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.5.4/Kairos-0.5.4.zip" type="application/octet-stream" sparkle:edSignature="en9q6kwnbCI+NxZ75bJFGoFMuKkuvp7eHOR7e447mVK7Pro4Bs3ZfIZzypzGug0PUTqpYbP9KRtgDhwUgJ4BBw==" length="3817683" />
+      <description><![CDATA[<p>Claude'un butonlu soruları ("sıradaki adım" kutusu) artık kartta her zaman görünüyor ve başka bir karttayken üst şeritte çıkıyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.5.5/Kairos-0.5.5.zip" type="application/octet-stream" sparkle:edSignature="oc0RcytVoBgl1qyDrWl+QZl8nHUpQ3i3NyQMaZat6LByE5vXm8+FJQ4ZOPzvh42xqPVeWmSrUltRyaX7eOEAAA==" length="3834107" />
     </item>
   </channel>
 </rss>
