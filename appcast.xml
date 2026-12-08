@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.6</title>
-      <pubDate>Tue, 08 Dec 2026 09:58:32 +0000</pubDate>
-      <sparkle:version>22</sparkle:version>
-      <sparkle:shortVersionString>0.6.6</sparkle:shortVersionString>
+      <title>Kairos 0.6.7</title>
+      <pubDate>Tue, 08 Dec 2026 10:10:14 +0000</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>0.6.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Claude cevap yazarken Kairos'u kapatırsan önce sorar; 'Bitince kapat' turun bitmesini bekler</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.6/Kairos-0.6.6.zip" type="application/octet-stream" sparkle:edSignature="SoshtP2TR3+/3LnbjnMSaA9quSLLB1v3GGwSWQ0CmFl1di92EywEp2KYD3A/iXBOH5+8XKKZOumqAgl8YSd8BQ==" length="4341787" />
+      <description><![CDATA[<p>Başka bir oturumun başlattığı sohbetlerde ilk mesaj artık Claude'daki gibi Görev kartı olarak görünüyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.7/Kairos-0.6.7.zip" type="application/octet-stream" sparkle:edSignature="es9Lqa31tVYAvY2aelfebYjaJ4+stPgSKyqBE2gou3GOCbvFlZOYDgUT2j9fLV+8xedZX1R20ebY2IzNABryAg==" length="4411967" />
     </item>
   </channel>
 </rss>
