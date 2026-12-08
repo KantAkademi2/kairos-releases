@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.19</title>
-      <pubDate>Tue, 08 Dec 2026 18:00:22 +0000</pubDate>
-      <sparkle:version>35</sparkle:version>
-      <sparkle:shortVersionString>0.6.19</sparkle:shortVersionString>
+      <title>Kairos 0.6.20</title>
+      <pubDate>Tue, 08 Dec 2026 18:19:41 +0000</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>0.6.20</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Proje adları uygulamalardaki gibi; Proje adları… (⌘,) ekranıyla birleştirip adlandırabilirsin</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.19/Kairos-0.6.19.zip" type="application/octet-stream" sparkle:edSignature="wv1tbDbfiG4/qPCoIqEgbZ7PKFd3XURT/mdv7XZ0Qd+fYN70XYqTne3WWrvOYDY8htdo/PmhLyiZBS0R4+tzBg==" length="6569630" />
+      <description><![CDATA[<p>Uzun sohbetler Deste'den kaybolmuyor; klasörsüz sohbetler çalıştıkları projede</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.20/Kairos-0.6.20.zip" type="application/octet-stream" sparkle:edSignature="lR7qkLg+gIc78Lf84y/aCizI/hJ/Sp2b+0WmWhO3tR3sjnQutnPX13QTMQQBVSt70dNJquSvcG+hmroWDSKYAA==" length="6590570" />
     </item>
   </channel>
 </rss>
