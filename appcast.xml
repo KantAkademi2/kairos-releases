@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.5.6</title>
-      <pubDate>Tue, 08 Dec 2026 08:48:01 +0000</pubDate>
-      <sparkle:version>12</sparkle:version>
-      <sparkle:shortVersionString>0.5.6</sparkle:shortVersionString>
+      <title>Kairos 0.5.7</title>
+      <pubDate>Tue, 08 Dec 2026 08:54:10 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.5.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Claude çökerse öneriler beklemeden Codex'ten gelir (30 sn'de geçer, sonraki 10 dk önce Codex); öneri Codex'ten gelince yazı kutusunda küçük "Codex" etiketi.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.5.6/Kairos-0.5.6.zip" type="application/octet-stream" sparkle:edSignature="MmPE9EAh2kLe3SD+NutFBA4FQj4Am+za2G0Bhc8x+HRgRG8ooASkJ8d2KXeydjLdSXQ4TejUfoAyz5+Oi+T1AA==" length="3840389" />
+      <description><![CDATA[<p>Sorudaki butonlar cevabı hemen gönderiyor; üst şeritteki soruları ✕ ile öteleyebilirsin (okunmadılarda kalır), okunmadı bıraktıkların da şeritten kalkıyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.5.7/Kairos-0.5.7.zip" type="application/octet-stream" sparkle:edSignature="dKKW5j6jZu2JzOiTTrRheKPbeQ3bArtb1VF1md24ti6MG5e3gI1cWcMEBhrWf6O/EQAGhmc5h40pyME8lpwNDQ==" length="3868962" />
     </item>
   </channel>
 </rss>
