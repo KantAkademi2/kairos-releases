@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.24</title>
-      <pubDate>Wed, 09 Dec 2026 09:46:11 +0000</pubDate>
-      <sparkle:version>44</sparkle:version>
-      <sparkle:shortVersionString>0.6.24</sparkle:shortVersionString>
+      <title>Kairos 0.6.25</title>
+      <pubDate>Wed, 09 Dec 2026 10:04:10 +0000</pubDate>
+      <sparkle:version>46</sparkle:version>
+      <sparkle:shortVersionString>0.6.25</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Sohbet ekranındaki yukarı aşağı titreme giderildi</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.24/Kairos-0.6.24.zip" type="application/octet-stream" sparkle:edSignature="+NPn6wLyHAS/viBAxlqUY6FKdx3fzBzjWuG1+w79VZJTA6rZfGdtoNaa+yOyrYEcmsfZfaCs0TDaVFRl9/1CBw==" length="6847015" />
+      <description><![CDATA[<p>Deste işlemlerini Mac, iPhone ve iPad arasında geri alabilirsin. Mobilde sohbetler, görseller ve çalışma adımları daha okunaklı. Aynı QR koduyla birden fazla cihaz bağlayabilirsin.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.25/Kairos-0.6.25.zip" type="application/octet-stream" sparkle:edSignature="Hn3oQ/0v3uJOQnUqCq07FqZenqvJh8KmYKZVgcj6ykE68BsbVCWr4GTX6uwQLhipF6ZCvJcuAc5oYE+c6n/eBg==" length="6946205" />
     </item>
   </channel>
 </rss>
