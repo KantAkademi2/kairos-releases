@@ -9,7 +9,7 @@
       <sparkle:version>49</sparkle:version>
       <sparkle:shortVersionString>0.6.26</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Arka plan bildirimi gelen Claude sohbetlerinde önceki cevaplar artık kaybolmuyor</p>]]></description>
+      <description><![CDATA[<p>Deste’de Okudum, Sonra ve Ertele işlemlerinin son 30’unu sırayla geri alabilirsin. Aynı Mac’e bağlı iPhone ve iPad bu geçmişi paylaşır. Mac uygulamasını kapatınca geçmiş sıfırlanır.</p><p>Güncel mobil sürümle çalışan sohbetleri açabilir, ertelenen kartları geri getirebilir ve soruları seçenek açıklamalarıyla görebilirsin. Kairos’un yürüttüğü Claude oturumuna ek mesaj iletebilir, çalışan Codex sohbetinde mesajı sıraya ekleyebilirsin.</p><p>Arka plan bildirimi gelen Claude sohbetlerinde önceki cevaplar artık kaybolmuyor.</p>]]></description>
       <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.26/Kairos-0.6.26.zip" type="application/octet-stream" sparkle:edSignature="lODmUqR0uA41TngLrHU8Nyy/JDaSxFVutXfntsIkI5ad/JTIH0NsJYYLuHK90F6qG6JJiYJcsqIoEeLFGD9SAg==" length="7083495" />
     </item>
   </channel>
