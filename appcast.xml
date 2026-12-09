@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.25</title>
-      <pubDate>Wed, 09 Dec 2026 10:04:10 +0000</pubDate>
-      <sparkle:version>46</sparkle:version>
-      <sparkle:shortVersionString>0.6.25</sparkle:shortVersionString>
+      <title>Kairos 0.6.26</title>
+      <pubDate>Wed, 09 Dec 2026 10:52:38 +0000</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>0.6.26</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Deste işlemlerini Mac, iPhone ve iPad arasında geri alabilirsin. Mobilde sohbetler, görseller ve çalışma adımları daha okunaklı. Aynı QR koduyla birden fazla cihaz bağlayabilirsin.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.25/Kairos-0.6.25.zip" type="application/octet-stream" sparkle:edSignature="Hn3oQ/0v3uJOQnUqCq07FqZenqvJh8KmYKZVgcj6ykE68BsbVCWr4GTX6uwQLhipF6ZCvJcuAc5oYE+c6n/eBg==" length="6946205" />
+      <description><![CDATA[<p>Arka plan bildirimi gelen Claude sohbetlerinde önceki cevaplar artık kaybolmuyor</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.26/Kairos-0.6.26.zip" type="application/octet-stream" sparkle:edSignature="lODmUqR0uA41TngLrHU8Nyy/JDaSxFVutXfntsIkI5ad/JTIH0NsJYYLuHK90F6qG6JJiYJcsqIoEeLFGD9SAg==" length="7083495" />
     </item>
   </channel>
 </rss>
