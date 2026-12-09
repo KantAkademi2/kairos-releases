@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.22</title>
-      <pubDate>Tue, 08 Dec 2026 22:16:15 +0000</pubDate>
-      <sparkle:version>40</sparkle:version>
-      <sparkle:shortVersionString>0.6.22</sparkle:shortVersionString>
+      <title>Kairos 0.6.23</title>
+      <pubDate>Wed, 09 Dec 2026 00:01:19 +0000</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>0.6.23</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Uzun komut çalıştıran Codex sohbetleri artık 'çalışıyor' listesinden düşmüyor</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.22/Kairos-0.6.22.zip" type="application/octet-stream" sparkle:edSignature="AqKy9E5btQg0woas+334QeI1OAy+0MZQhKgoWpZWeOhkQ9zUj7dPUxAFn8b5ndbE0I87mczIZjobP4de53qBBQ==" length="6612358" />
+      <description><![CDATA[<p>Codex'in sorduğu sorular kartta görünüyor, sohbetler en alttan açılıyor, Destede imleç doğrudan yazı kutusunda</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.23/Kairos-0.6.23.zip" type="application/octet-stream" sparkle:edSignature="h3OWBHsqpgTxJNaLoiYF9GZYps/oTtUCiErVKJZHDMujYztb0td58shSyftVVihKmUH4jPC5L32tPFvppxLqAg==" length="6840598" />
     </item>
   </channel>
 </rss>
