@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.26</title>
-      <pubDate>Wed, 09 Dec 2026 10:52:38 +0000</pubDate>
-      <sparkle:version>49</sparkle:version>
-      <sparkle:shortVersionString>0.6.26</sparkle:shortVersionString>
+      <title>Kairos 0.6.27</title>
+      <pubDate>Wed, 09 Dec 2026 11:15:50 +0000</pubDate>
+      <sparkle:version>52</sparkle:version>
+      <sparkle:shortVersionString>0.6.27</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Deste’de Okudum, Sonra ve Ertele işlemlerinin son 30’unu sırayla geri alabilirsin. Aynı Mac’e bağlı iPhone ve iPad bu geçmişi paylaşır. Mac uygulamasını kapatınca geçmiş sıfırlanır.</p><p>Güncel mobil sürümle çalışan sohbetleri açabilir, ertelenen kartları geri getirebilir ve soruları seçenek açıklamalarıyla görebilirsin. Kairos’un yürüttüğü Claude oturumuna ek mesaj iletebilir, çalışan Codex sohbetinde mesajı sıraya ekleyebilirsin.</p><p>Arka plan bildirimi gelen Claude sohbetlerinde önceki cevaplar artık kaybolmuyor.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.26/Kairos-0.6.26.zip" type="application/octet-stream" sparkle:edSignature="lODmUqR0uA41TngLrHU8Nyy/JDaSxFVutXfntsIkI5ad/JTIH0NsJYYLuHK90F6qG6JJiYJcsqIoEeLFGD9SAg==" length="7083495" />
+      <description><![CDATA[<p>iPhone veya iPad bağla menüsünden Dış erişimi açarak aynı Wi-Fi ağından uzaktayken de Kairos kullanabilirsin. Ek uygulama gerekmez. Bağlantı uçtan uca şifrelenir. Mac açık ve uyanık kalmalı. Mobilde TestFlight build 5 veya üstü gerekir.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.27/Kairos-0.6.27.zip" type="application/octet-stream" sparkle:edSignature="it/4/NDSxBPY2f9hjfxhUwJafYP24rMT22ssrDdjD6t+8Qkn6WqhX2nlUGBrEU45QR0GjwTJ7lp34Puu4+G3Ag==" length="7154562" />
     </item>
   </channel>
 </rss>
