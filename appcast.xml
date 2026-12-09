@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.27</title>
-      <pubDate>Wed, 09 Dec 2026 11:15:50 +0000</pubDate>
-      <sparkle:version>52</sparkle:version>
-      <sparkle:shortVersionString>0.6.27</sparkle:shortVersionString>
+      <title>Kairos 0.6.28</title>
+      <pubDate>Wed, 09 Dec 2026 11:48:38 +0000</pubDate>
+      <sparkle:version>53</sparkle:version>
+      <sparkle:shortVersionString>0.6.28</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>iPhone veya iPad bağla menüsünden Dış erişimi açarak aynı Wi-Fi ağından uzaktayken de Kairos kullanabilirsin. Ek uygulama gerekmez. Bağlantı uçtan uca şifrelenir. Mac açık ve uyanık kalmalı. Mobilde TestFlight build 5 veya üstü gerekir.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.27/Kairos-0.6.27.zip" type="application/octet-stream" sparkle:edSignature="it/4/NDSxBPY2f9hjfxhUwJafYP24rMT22ssrDdjD6t+8Qkn6WqhX2nlUGBrEU45QR0GjwTJ7lp34Puu4+G3Ag==" length="7154562" />
+      <description><![CDATA[<p>Çalışan sohbetleri iPhone ve iPad’de sağa kaydırarak okundu işaretleyebilir, sola kaydırarak okunmadı bırakabilirsin. Sohbet çalışmaya devam eder ve yeni yanıt desteye döner. Geri alma cihazlar arasında ortaktır. Mobilde TestFlight build 6 veya üstü gerekir.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.28/Kairos-0.6.28.zip" type="application/octet-stream" sparkle:edSignature="kg1eZ2ZTXY1+MePBzBMM4+vh0gkRAaIS0DsoX2xr3FO9bEIQ1zO5t5sZn5r7wJxIm88af96JKDBkm/j+BADSCQ==" length="7188867" />
     </item>
   </channel>
 </rss>
