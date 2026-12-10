@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.38</title>
-      <pubDate>Thu, 10 Dec 2026 20:33:45 +0000</pubDate>
-      <sparkle:version>67</sparkle:version>
-      <sparkle:shortVersionString>0.6.38</sparkle:shortVersionString>
+      <title>Kairos 0.6.39</title>
+      <pubDate>Thu, 10 Dec 2026 20:38:30 +0000</pubDate>
+      <sparkle:version>68</sparkle:version>
+      <sparkle:shortVersionString>0.6.39</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Notu var olan bir sohbete gönderme, yeni sohbetin Claude/Codex uygulamasında açılması, yazarken kasma düzeltmesi, Odak'ta daha anlaşılır rakamlar</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.38/Kairos-0.6.38.zip" type="application/octet-stream" sparkle:edSignature="IijKBmKxhFgx8zS/WjKh+nYNM9bIK6GEtO5KjEw6EQZOVd50U/RmGwBj76G/q6jA2CPaj8UF1ca5fJYJLSNGAQ==" length="8190513" />
+      <description><![CDATA[<p>Kartta ve çalışanlar listesinde 'Sayfaya git': sohbetin çalıştığı sayfa tek tıkla açılıyor</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.39/Kairos-0.6.39.zip" type="application/octet-stream" sparkle:edSignature="hhDq63fj91j9tPuuBavh/Lh+JBaU6a4ZH3CXl7MNFOn4BR3zfshTkwH/+CUmTmjbX9eRWT1x0QDydt7dZwiHAg==" length="8206665" />
     </item>
   </channel>
 </rss>
