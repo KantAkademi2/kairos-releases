@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.29</title>
-      <pubDate>Thu, 10 Dec 2026 08:09:30 +0000</pubDate>
-      <sparkle:version>58</sparkle:version>
-      <sparkle:shortVersionString>0.6.29</sparkle:shortVersionString>
+      <title>Kairos 0.6.30</title>
+      <pubDate>Thu, 10 Dec 2026 08:35:00 +0000</pubDate>
+      <sparkle:version>59</sparkle:version>
+      <sparkle:shortVersionString>0.6.30</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>iPhone ve iPad artık ara mesajlarda paylaşılan görselleri de alır. Numaralı galeri için TestFlight üzerinden 11 numaralı sürümü kur.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.29/Kairos-0.6.29.zip" type="application/octet-stream" sparkle:edSignature="S05zv6jdsGt6ZmFPhpLljGnl2IHwIjDF4Y82tghIdLVLptl2oe0g0MWfQeQal3mK9y8uoWU+PBIzE0ta7dmSBw==" length="7370318" />
+      <description><![CDATA[<p>TestFlight 12 ile Mac’te açık olan tek sorulu Codex formunu telefondan yanıtlayabilirsin. Kairos için Erişilebilirlik izni gerekir. Sohbet değişmez, cevap sıraya eklenmez.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.30/Kairos-0.6.30.zip" type="application/octet-stream" sparkle:edSignature="6jnFmHbvZ0k0s4O4Jcj8OgIyBqf0oFfJqY3o7MdDgqf+IQsrZWNkoHU0d8NPbcqHZsjRMLLCGpAF29aAQAYaAQ==" length="7508315" />
     </item>
   </channel>
 </rss>
