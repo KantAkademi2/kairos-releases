@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.35</title>
-      <pubDate>Thu, 10 Dec 2026 17:50:08 +0000</pubDate>
-      <sparkle:version>64</sparkle:version>
-      <sparkle:shortVersionString>0.6.35</sparkle:shortVersionString>
+      <title>Kairos 0.6.36</title>
+      <pubDate>Thu, 10 Dec 2026 18:02:31 +0000</pubDate>
+      <sparkle:version>65</sparkle:version>
+      <sparkle:shortVersionString>0.6.36</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Kairos'tan mesaj gönderilen uzun Claude sohbetleri artık gizlenmiyor</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.35/Kairos-0.6.35.zip" type="application/octet-stream" sparkle:edSignature="zKYhp6gfJ7cWbfznEUmgW8wrCnqDyESAiXYHfjWtg53ija5qAVqkLtYUPpbrycBmfRtj2S4TqRA4/Ht4YdOJCg==" length="7792840" />
+      <description><![CDATA[<p>İki kimlikli eski Codex sohbet dosyalarında başlık, açma ve gönderme düzeltildi</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.36/Kairos-0.6.36.zip" type="application/octet-stream" sparkle:edSignature="YMl49VOO9c3Kenm37t/ThbY+Ux9GOt1E0+HfFqtAzpKTNf1tgCXmqCNgFffA+S398OGGdsAZhcgZaUvO9pxSCA==" length="7798269" />
     </item>
   </channel>
 </rss>
