@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.36</title>
-      <pubDate>Thu, 10 Dec 2026 18:02:31 +0000</pubDate>
-      <sparkle:version>65</sparkle:version>
-      <sparkle:shortVersionString>0.6.36</sparkle:shortVersionString>
+      <title>Kairos 0.6.37</title>
+      <pubDate>Thu, 10 Dec 2026 18:22:01 +0000</pubDate>
+      <sparkle:version>66</sparkle:version>
+      <sparkle:shortVersionString>0.6.37</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>İki kimlikli eski Codex sohbet dosyalarında başlık, açma ve gönderme düzeltildi</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.36/Kairos-0.6.36.zip" type="application/octet-stream" sparkle:edSignature="YMl49VOO9c3Kenm37t/ThbY+Ux9GOt1E0+HfFqtAzpKTNf1tgCXmqCNgFffA+S398OGGdsAZhcgZaUvO9pxSCA==" length="7798269" />
+      <description><![CDATA[<p>Odak yenilendi: solda projeler, mail gibi proje sayfası, notlar ve fikirler, 📌 Sabitler, ⌃Space ile her yerden hızlı not</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.37/Kairos-0.6.37.zip" type="application/octet-stream" sparkle:edSignature="I4bTH6gPr8XUOzVkbN1MRG7KQUtsVBaW+uvr7V/1xhDKdmnEQ41FcK04XpDWVphrz8q2iU9y2/GtjTCAyORcCA==" length="8071605" />
     </item>
   </channel>
 </rss>
