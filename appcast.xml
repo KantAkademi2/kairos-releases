@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.30</title>
-      <pubDate>Thu, 10 Dec 2026 08:35:00 +0000</pubDate>
-      <sparkle:version>59</sparkle:version>
-      <sparkle:shortVersionString>0.6.30</sparkle:shortVersionString>
+      <title>Kairos 0.6.31</title>
+      <pubDate>Thu, 10 Dec 2026 16:35:38 +0000</pubDate>
+      <sparkle:version>60</sparkle:version>
+      <sparkle:shortVersionString>0.6.31</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>TestFlight 12 ile Mac’te açık olan tek sorulu Codex formunu telefondan yanıtlayabilirsin. Kairos için Erişilebilirlik izni gerekir. Sohbet değişmez, cevap sıraya eklenmez.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.30/Kairos-0.6.30.zip" type="application/octet-stream" sparkle:edSignature="6jnFmHbvZ0k0s4O4Jcj8OgIyBqf0oFfJqY3o7MdDgqf+IQsrZWNkoHU0d8NPbcqHZsjRMLLCGpAF29aAQAYaAQ==" length="7508315" />
+      <description><![CDATA[<p>Mesajların tamamını tek tıkla kopyalama düğmesi</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.31/Kairos-0.6.31.zip" type="application/octet-stream" sparkle:edSignature="g6DAbRXvnxf7xYUEPUR4up+mWYUDJOuOmi5eVvyWjbxt9VyP+4/enmnK+pqGpxsVdNPOawEM5JxpREBlbBWGBg==" length="7521787" />
     </item>
   </channel>
 </rss>
