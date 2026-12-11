@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.42</title>
-      <pubDate>Fri, 11 Dec 2026 12:12:33 +0000</pubDate>
-      <sparkle:version>71</sparkle:version>
-      <sparkle:shortVersionString>0.6.42</sparkle:shortVersionString>
+      <title>Kairos 0.6.43</title>
+      <pubDate>Fri, 11 Dec 2026 14:21:42 +0000</pubDate>
+      <sparkle:version>72</sparkle:version>
+      <sparkle:shortVersionString>0.6.43</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Odak'ta kasma giderildi: açık sohbet kartı başka sohbetler değişince yeniden çizilmiyor, son açılan sohbetler hazırda bekliyor</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.42/Kairos-0.6.42.zip" type="application/octet-stream" sparkle:edSignature="4adS6xUIXisU6479Kz0D8pUQQif0nBgXOxjvFesjpkBaNJnCOzORSOAJKEGdG2jpnTC/N4mcuzZqTlFG4O4fCA==" length="8466907" />
+      <description><![CDATA[<p>Kartlar ve Odak daha akıcı: kartlar sırayla geliyor, OpenAI anahtarı her çizimde okunmuyor</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.43/Kairos-0.6.43.zip" type="application/octet-stream" sparkle:edSignature="2fGHA/VOEDHiab1bdWIfyku3pilMNvIjK0v6onrqLDUJnhmLsCz5E7Xh/GBisLNUxeDskgq6gAySEUVmVqp+AQ==" length="8506976" />
     </item>
   </channel>
 </rss>
