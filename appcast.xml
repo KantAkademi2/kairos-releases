@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.43</title>
-      <pubDate>Fri, 11 Dec 2026 14:21:42 +0000</pubDate>
-      <sparkle:version>72</sparkle:version>
-      <sparkle:shortVersionString>0.6.43</sparkle:shortVersionString>
+      <title>Kairos 0.6.44</title>
+      <pubDate>Fri, 11 Dec 2026 17:06:31 +0000</pubDate>
+      <sparkle:version>73</sparkle:version>
+      <sparkle:shortVersionString>0.6.44</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Kartlar ve Odak daha akıcı: kartlar sırayla geliyor, OpenAI anahtarı her çizimde okunmuyor</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.43/Kairos-0.6.43.zip" type="application/octet-stream" sparkle:edSignature="2fGHA/VOEDHiab1bdWIfyku3pilMNvIjK0v6onrqLDUJnhmLsCz5E7Xh/GBisLNUxeDskgq6gAySEUVmVqp+AQ==" length="8506976" />
+      <description><![CDATA[<p>Mesaja fotoğraf ekleme: düğmeyle seç, ⌘V ile yapıştır ya da sürükleyip bırak</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.44/Kairos-0.6.44.zip" type="application/octet-stream" sparkle:edSignature="P10CrCQ58D9ZVooHVCaxRGQdWdJ8JJ/nc50IuuHm+FZyiAJqsT6MqeK0agPowInKX64YoTFTJjf86KWHJYQvDA==" length="8566126" />
     </item>
   </channel>
 </rss>
