@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.51</title>
-      <pubDate>Sat, 12 Dec 2026 14:56:39 +0000</pubDate>
-      <sparkle:version>81</sparkle:version>
-      <sparkle:shortVersionString>0.6.51</sparkle:shortVersionString>
+      <title>Kairos 0.6.52</title>
+      <pubDate>Sat, 12 Dec 2026 15:04:14 +0000</pubDate>
+      <sparkle:version>82</sparkle:version>
+      <sparkle:shortVersionString>0.6.52</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Odak: eski sohbetler artık 'Senden bir şey istiyor'da görünmüyor</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.51/Kairos-0.6.51.zip" type="application/octet-stream" sparkle:edSignature="B8y6zyscIAWGAqtduUxggnk5p1zXat0XTf1lxh4dgWSi8M9LLBT22WgN0kHO/+Bpcha+aXapaxnWUf4Fsp+kDw==" length="9202920" />
+      <description><![CDATA[<p>TestFlight 16 ile iPhone ve iPad’de çalışan sohbetlerin süresini görebilirsin. Uzun yanıtlar güncellenirken aynı metnin tekrar işlenmesi azaltıldı. Mesaj alanı yazarken genişliyor ve aynı sohbeti yeniden seçtiğinde okuduğun yer korunuyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.52/Kairos-0.6.52.zip" type="application/octet-stream" sparkle:edSignature="TAX//sQS5c+1Gd9nUyUwqD8CZ5evxu4LY3iqxX+cQNGPITm5EXoiJis66RMBj4PbEKFi0Pse7JWQIOC/ebKXBQ==" length="9314974" />
     </item>
   </channel>
 </rss>
