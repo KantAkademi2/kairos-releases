@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.49</title>
-      <pubDate>Sat, 12 Dec 2026 14:23:59 +0000</pubDate>
-      <sparkle:version>79</sparkle:version>
-      <sparkle:shortVersionString>0.6.49</sparkle:shortVersionString>
+      <title>Kairos 0.6.50</title>
+      <pubDate>Sat, 12 Dec 2026 14:29:55 +0000</pubDate>
+      <sparkle:version>80</sparkle:version>
+      <sparkle:shortVersionString>0.6.50</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>TestFlight 15 ile iPhone ve iPad’de eski mesajları yukarı kaydırarak yükleyebilir, uzun yanıtları okuyabilir, fotoğraflı sohbet başlatabilir ve kart işlemlerini Mac ile ortak geçmişten topluca geri alabilirsin.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.49/Kairos-0.6.49.zip" type="application/octet-stream" sparkle:edSignature="JsYTz8zO9l/zDNVTSmn25Bek7Vo+mlM8d9qhLoWm08xrkYZ+qCbFWoZosOU8tU272S11dqKPKQ4Vgno/9uiABQ==" length="9065516" />
+      <description><![CDATA[<p>Fotoğraf ekleme düzeldi: karta sürükle, ⌘V ile yapıştır ya da son fotoğraflardan seç</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.50/Kairos-0.6.50.zip" type="application/octet-stream" sparkle:edSignature="ICAvk1X0RVukAZichu7c/MDeXTPwMQg4id2Eibx2gPRAOFaWpz2zCodvWKnBbJ5TA+2saY1mDeJOCaTDhCCjDw==" length="9199305" />
     </item>
   </channel>
 </rss>
