@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.46</title>
-      <pubDate>Sat, 12 Dec 2026 09:46:37 +0000</pubDate>
-      <sparkle:version>75</sparkle:version>
-      <sparkle:shortVersionString>0.6.46</sparkle:shortVersionString>
+      <title>Kairos 0.6.47</title>
+      <pubDate>Sat, 12 Dec 2026 10:14:46 +0000</pubDate>
+      <sparkle:version>76</sparkle:version>
+      <sparkle:shortVersionString>0.6.47</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>TestFlight 13 ile iPhone ve iPad’de Odak’ı açabilir, Mac ile ortak proje notlarını, sabitleri, sohbet adlarını ve durum etiketlerini yönetebilir, mesajlarına fotoğraf ekleyebilirsin.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.46/Kairos-0.6.46.zip" type="application/octet-stream" sparkle:edSignature="W/zlDeZ+jdBsy3ER1cGe2eU1Jz7ramAsb8r54cKidNNhK49UiW2Hr5jwmUTnuW5eyiQBKLPmgRLA64q6IP9fBA==" length="8729812" />
+      <description><![CDATA[<p>Sabitler proje sayfası gibi görünüyor; Notlar ekranı ortalandı ve derlendi</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.47/Kairos-0.6.47.zip" type="application/octet-stream" sparkle:edSignature="Ff1Q5QAxbXx9goB1ii9hAMEcIoB2Mjw6d6RI7jtKxb8j/0XN1FPQmY2gEtdmZACbseqM5gHXUtwQ89aA0s37CQ==" length="8788402" />
     </item>
   </channel>
 </rss>
