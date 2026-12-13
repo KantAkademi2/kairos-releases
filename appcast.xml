@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.59</title>
-      <pubDate>Sun, 13 Dec 2026 21:45:43 +0000</pubDate>
-      <sparkle:version>92</sparkle:version>
-      <sparkle:shortVersionString>0.6.59</sparkle:shortVersionString>
+      <title>Kairos 0.6.60</title>
+      <pubDate>Sun, 13 Dec 2026 22:03:33 +0000</pubDate>
+      <sparkle:version>93</sparkle:version>
+      <sparkle:shortVersionString>0.6.60</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>iPhone ve iPad’den başlattığın Codex sohbetleri artık Odak’ta kalır. Yeni mesaj gönderdiğinde asistanın önceki yanıtlarda paylaştığı görselleri galeride görebilirsin.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.59/Kairos-0.6.59.zip" type="application/octet-stream" sparkle:edSignature="r65xNMOjJMzar4cPjA9ibfAlovMWz3a+cgggGRasDCsJEb63DMOo+4n/AcXEYG1y9XPATnF+W9ktysKFqChiDw==" length="9957054" />
+      <description><![CDATA[<p>Sohbetteki yerel HTML dosyaları artık yan panelde etkileşimli açılıyor. Chrome’a geç düğmesi, sekme bilgisi varsa Claude veya Codex’in kullandığı açık sekmeyi öne getiriyor. İlk kullanımda Mac’in Chrome için Otomasyon izni isteyebilir. Bekleyen Codex sorularını ve seçeneklerini yazma alanının üzerinde görebilir, Codex’te yanıtla ile ilgili sohbete geçebilirsin.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.60/Kairos-0.6.60.zip" type="application/octet-stream" sparkle:edSignature="5KEYaGrYglWprf1HGVHDj8LaGW0UKejRCvgpY/ToFqOVFwf28ipIGJ8TOjMdXDyk3C+T/ySv38hcz/oQHmV1Cg==" length="10055343" />
     </item>
   </channel>
 </rss>
