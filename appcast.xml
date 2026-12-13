@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.60</title>
-      <pubDate>Sun, 13 Dec 2026 22:03:33 +0000</pubDate>
-      <sparkle:version>93</sparkle:version>
-      <sparkle:shortVersionString>0.6.60</sparkle:shortVersionString>
+      <title>Kairos 0.6.61</title>
+      <pubDate>Sun, 13 Dec 2026 22:21:08 +0000</pubDate>
+      <sparkle:version>94</sparkle:version>
+      <sparkle:shortVersionString>0.6.61</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Sohbetteki yerel HTML dosyaları artık yan panelde etkileşimli açılıyor. Chrome’a geç düğmesi, sekme bilgisi varsa Claude veya Codex’in kullandığı açık sekmeyi öne getiriyor. İlk kullanımda Mac’in Chrome için Otomasyon izni isteyebilir. Bekleyen Codex sorularını ve seçeneklerini yazma alanının üzerinde görebilir, Codex’te yanıtla ile ilgili sohbete geçebilirsin.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.60/Kairos-0.6.60.zip" type="application/octet-stream" sparkle:edSignature="5KEYaGrYglWprf1HGVHDj8LaGW0UKejRCvgpY/ToFqOVFwf28ipIGJ8TOjMdXDyk3C+T/ySv38hcz/oQHmV1Cg==" length="10055343" />
+      <description><![CDATA[<p>Finder’da bir veya birkaç klasörü kopyalayıp sohbete yapıştırabilirsin. Kairos her klasörün tam yolunu ayrı satıra ekler. Klasör içeriği yüklenmez. Mesajı gönderdikten sonra geri alma sırasında oluşabilen hata da düzeltildi.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.61/Kairos-0.6.61.zip" type="application/octet-stream" sparkle:edSignature="chmaOEEYTfIE4PHvTpChIUqrhBgmjq+6ie7bZfBDbR5T3j1JHsMFD8pdCiKbMC8/q3e4dZL1yI2n7BLZIO7GDw==" length="10065542" />
     </item>
   </channel>
 </rss>
