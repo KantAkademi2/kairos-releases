@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.61</title>
-      <pubDate>Sun, 13 Dec 2026 22:21:08 +0000</pubDate>
-      <sparkle:version>94</sparkle:version>
-      <sparkle:shortVersionString>0.6.61</sparkle:shortVersionString>
+      <title>Kairos 0.6.62</title>
+      <pubDate>Sun, 13 Dec 2026 22:52:55 +0000</pubDate>
+      <sparkle:version>95</sparkle:version>
+      <sparkle:shortVersionString>0.6.62</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Finder’da bir veya birkaç klasörü kopyalayıp sohbete yapıştırabilirsin. Kairos her klasörün tam yolunu ayrı satıra ekler. Klasör içeriği yüklenmez. Mesajı gönderdikten sonra geri alma sırasında oluşabilen hata da düzeltildi.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.61/Kairos-0.6.61.zip" type="application/octet-stream" sparkle:edSignature="chmaOEEYTfIE4PHvTpChIUqrhBgmjq+6ie7bZfBDbR5T3j1JHsMFD8pdCiKbMC8/q3e4dZL1yI2n7BLZIO7GDw==" length="10065542" />
+      <description><![CDATA[<p>Deste’de aşağı ok artık sıradaki sohbetlerle çakışmıyor. Okunmadı bırak, Ertele, uygulamada aç ve Okudum düğmeleri kartın altında. Dar pencerelerde sıradaki sohbetlere menüden ulaşabilirsin.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.62/Kairos-0.6.62.zip" type="application/octet-stream" sparkle:edSignature="gJxCV/10ALaJw4ZHoynohNZEsbyNsCqemo85OVZJUZJWastnh7cl75pJs0rDU7Y5pBukEyYqxoU147gliz0KAA==" length="10023234" />
     </item>
   </channel>
 </rss>
