@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.54</title>
-      <pubDate>Sat, 12 Dec 2026 18:30:27 +0000</pubDate>
-      <sparkle:version>85</sparkle:version>
-      <sparkle:shortVersionString>0.6.54</sparkle:shortVersionString>
+      <title>Kairos 0.6.55</title>
+      <pubDate>Sun, 13 Dec 2026 11:19:24 +0000</pubDate>
+      <sparkle:version>86</sparkle:version>
+      <sparkle:shortVersionString>0.6.55</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Uzun chatlerde önceki mesajlar: 5'er 5'er açılan bütün geçmiş</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.54/Kairos-0.6.54.zip" type="application/octet-stream" sparkle:edSignature="T25Hp2iDqLGiosEK2HO+7uYR+QZTGiJIw/giREUVDE3F3G1uu4VJ0PUJAatabrqSP+w6A56Emt7bkQErQ0wHBw==" length="9413453" />
+      <description><![CDATA[<p>Odak'ta sohbete daha çok yer: tek satır başlık, notlar listede, Okudum/Kartlarda/Claude'da aç mesaj kutusunda; eke tıklayınca fotoğraf büyük açılıyor</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.55/Kairos-0.6.55.zip" type="application/octet-stream" sparkle:edSignature="afqjoCvlRiuY+zR7RKnGt9a0QnvhhLLD+LVdsN+8ejmfMjgy91SohH86qW608H6Qpd+X1j98MQ6oMzwJOyLLBg==" length="9466122" />
     </item>
   </channel>
 </rss>
