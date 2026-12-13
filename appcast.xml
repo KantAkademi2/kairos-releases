@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.56</title>
-      <pubDate>Sun, 13 Dec 2026 11:31:19 +0000</pubDate>
-      <sparkle:version>87</sparkle:version>
-      <sparkle:shortVersionString>0.6.56</sparkle:shortVersionString>
+      <title>Kairos 0.6.57</title>
+      <pubDate>Sun, 13 Dec 2026 11:57:20 +0000</pubDate>
+      <sparkle:version>88</sparkle:version>
+      <sparkle:shortVersionString>0.6.57</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Deste'de daha çok alan: tek satır başlık, yanlarda düğmeler ve Sırada, geniş yazı, biten turda adımlar tek satır</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.56/Kairos-0.6.56.zip" type="application/octet-stream" sparkle:edSignature="8AJzLqXnxoVnxiW1tN8FKXewZz7IyoxR8TMtqOLeySaZWXpru5Ih5ziduAIltDe0LuYgtZvEXJH0ghtOCSPZDg==" length="9609218" />
+      <description><![CDATA[<p>Önceki turların fotoğrafları kaybolmuyor; Deste'de tek satır başlık, yan düğmeler ve Sırada listesi</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.57/Kairos-0.6.57.zip" type="application/octet-stream" sparkle:edSignature="eMCZFpLAkQ4lUqyQO+q7n3jyQFSJxLWKOpmEXdYUev8/BYaqgte2RGKxJ5poMZMJvM3u67ptTP8fg1ZUbXiVDA==" length="9616884" />
     </item>
   </channel>
 </rss>
