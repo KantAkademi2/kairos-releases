@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.57</title>
-      <pubDate>Sun, 13 Dec 2026 11:57:20 +0000</pubDate>
-      <sparkle:version>88</sparkle:version>
-      <sparkle:shortVersionString>0.6.57</sparkle:shortVersionString>
+      <title>Kairos 0.6.58</title>
+      <pubDate>Sun, 13 Dec 2026 21:37:29 +0000</pubDate>
+      <sparkle:version>91</sparkle:version>
+      <sparkle:shortVersionString>0.6.58</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Önceki turların fotoğrafları kaybolmuyor; Deste'de tek satır başlık, yan düğmeler ve Sırada listesi</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.57/Kairos-0.6.57.zip" type="application/octet-stream" sparkle:edSignature="eMCZFpLAkQ4lUqyQO+q7n3jyQFSJxLWKOpmEXdYUev8/BYaqgte2RGKxJ5poMZMJvM3u67ptTP8fg1ZUbXiVDA==" length="9616884" />
+      <description><![CDATA[<p>Odak’ta Notlar ve fikirler bölümünde imleci bir notun üzerine getirdiğinde satırlar artık kaymıyor. Sohbete gönder, yeni sohbet ve sil işlemleri sağda simge olarak görünüyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.58/Kairos-0.6.58.zip" type="application/octet-stream" sparkle:edSignature="5abjYViK98E4KZ4EpWw/nqW/8tGDUY96l3TdFhnjg3nYNOSgN6n55B/5r0epoux5g96ihG3g8BXWJQnE1n5kCw==" length="9632527" />
     </item>
   </channel>
 </rss>
