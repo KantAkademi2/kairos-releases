@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.63</title>
-      <pubDate>Sun, 13 Dec 2026 22:57:41 +0000</pubDate>
-      <sparkle:version>96</sparkle:version>
-      <sparkle:shortVersionString>0.6.63</sparkle:shortVersionString>
+      <title>Kairos 0.6.64</title>
+      <pubDate>Mon, 14 Dec 2026 09:20:25 +0000</pubDate>
+      <sparkle:version>97</sparkle:version>
+      <sparkle:shortVersionString>0.6.64</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Sohbette HTML eklerinin küçük önizlemesini görebilir, tıklayarak etkileşimli sayfayı açabilirsin. Chrome’a geç düğmesi artık arka planda başka Chrome süreçleri çalışırken de ajanın açık sekmesini öne getiriyor.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.63/Kairos-0.6.63.zip" type="application/octet-stream" sparkle:edSignature="bGm17ylZ5dvP95fxZ4T2SSlf1NAdZvyAo3hQWqsyUocsHkQvTLXHJ0HMGgbDodNXLVh4s3mUXUT/h46BWJh5BA==" length="9650618" />
+      <description><![CDATA[<p>Deste’de kartlar sağa ve sola daha akıcı kayıyor. İptal edilen hareketler artık kartın okundu durumunu değiştirmiyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.64/Kairos-0.6.64.zip" type="application/octet-stream" sparkle:edSignature="JsuMxe5WWUFcDRBJ+GihGtMtGJoWYpOEYBx82oXlA4QqPYlmVvh3C3x8Imjm1Dl1UlaIlHWYNPWZJ6fz87zhAQ==" length="9657047" />
     </item>
   </channel>
 </rss>
