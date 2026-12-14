@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.65</title>
-      <pubDate>Mon, 14 Dec 2026 15:13:35 +0000</pubDate>
-      <sparkle:version>98</sparkle:version>
-      <sparkle:shortVersionString>0.6.65</sparkle:shortVersionString>
+      <title>Kairos 0.6.66</title>
+      <pubDate>Mon, 14 Dec 2026 16:47:50 +0000</pubDate>
+      <sparkle:version>99</sparkle:version>
+      <sparkle:shortVersionString>0.6.66</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Deste’de kaydırırken kartın arkasındaki kâğıt hafifçe eğiliyor. Sıradaki sohbetin metni önceden hazırlanıyor ve kartlar daha hızlı açılıyor.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.65/Kairos-0.6.65.zip" type="application/octet-stream" sparkle:edSignature="Sgy33yO1iuUlzWLm2e/kGg39rKN4O5JkeGzHJzdsa8hACjezODsqI1vGF9anJqAKWNsmpj22vmgPtpCpKAq0CQ==" length="9691068" />
+      <description><![CDATA[<p>Codex işi tamamladığında bekleyen soru kartı kapanır. Seçenekli Codex sorularında yanıtını Kairos’ta seçip Gönder’e basabilirsin. Form görünmüyorsa Aç ve gönder ile ilgili sohbeti açabilirsin. İlk gönderimde macOS Erişilebilirlik izni gerekebilir.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.66/Kairos-0.6.66.zip" type="application/octet-stream" sparkle:edSignature="Y7dUQFOiwBwC9sH9ZNlcKdfj9SenTWW8u5J1RD9pJJzRfQ92pwZhssmCdlqr3y5GeG7tkxogyECg5gjRd97JCQ==" length="9765033" />
     </item>
   </channel>
 </rss>
