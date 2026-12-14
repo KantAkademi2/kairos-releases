@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.64</title>
-      <pubDate>Mon, 14 Dec 2026 09:20:25 +0000</pubDate>
-      <sparkle:version>97</sparkle:version>
-      <sparkle:shortVersionString>0.6.64</sparkle:shortVersionString>
+      <title>Kairos 0.6.65</title>
+      <pubDate>Mon, 14 Dec 2026 15:13:35 +0000</pubDate>
+      <sparkle:version>98</sparkle:version>
+      <sparkle:shortVersionString>0.6.65</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Deste’de kartlar sağa ve sola daha akıcı kayıyor. İptal edilen hareketler artık kartın okundu durumunu değiştirmiyor.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.64/Kairos-0.6.64.zip" type="application/octet-stream" sparkle:edSignature="JsuMxe5WWUFcDRBJ+GihGtMtGJoWYpOEYBx82oXlA4QqPYlmVvh3C3x8Imjm1Dl1UlaIlHWYNPWZJ6fz87zhAQ==" length="9657047" />
+      <description><![CDATA[<p>Deste’de kaydırırken kartın arkasındaki kâğıt hafifçe eğiliyor. Sıradaki sohbetin metni önceden hazırlanıyor ve kartlar daha hızlı açılıyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.65/Kairos-0.6.65.zip" type="application/octet-stream" sparkle:edSignature="Sgy33yO1iuUlzWLm2e/kGg39rKN4O5JkeGzHJzdsa8hACjezODsqI1vGF9anJqAKWNsmpj22vmgPtpCpKAq0CQ==" length="9691068" />
     </item>
   </channel>
 </rss>
