@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.74</title>
-      <pubDate>Tue, 15 Dec 2026 22:37:44 +0000</pubDate>
-      <sparkle:version>109</sparkle:version>
-      <sparkle:shortVersionString>0.6.74</sparkle:shortVersionString>
+      <title>Kairos 0.6.75</title>
+      <pubDate>Tue, 15 Dec 2026 23:20:13 +0000</pubDate>
+      <sparkle:version>110</sparkle:version>
+      <sparkle:shortVersionString>0.6.75</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Odak’ta yönetici sohbetine “Hepsini onaylıyorum, yayına al” yazarak hazır görevleri yayımlayabilirsin. Kairos canlı sonuçları doğrular ve kanıtı olan notları kapatır.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.74/Kairos-0.6.74.zip" type="application/octet-stream" sparkle:edSignature="85L3uF8LEiPrDik0tFmEnq2JpEf8ICrPBr+0l8+xLlqkcIcUFMcmT1zC4eZu+mzUGeuUZb8wVUFrVaEUVIYGBA==" length="11403954" />
+      <description><![CDATA[<p>Odak yeniden açıldığında görevleri tekrar göndermeden sohbetlerden takip eder. Yönetici karar gereken konuları sorar, yanıtlarını ilgili işe aktarır ve güncel sonuçları gösterir.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.75/Kairos-0.6.75.zip" type="application/octet-stream" sparkle:edSignature="Pnnzd1pknNqUBapbR4fX02Ih8DCK4laQ8txzU3AAooZESOgokuqD2j/t1Z9jjoTBJIzK4ADEHczSrjVdUwy+Bw==" length="11688697" />
     </item>
   </channel>
 </rss>
