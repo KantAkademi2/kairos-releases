@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.67</title>
-      <pubDate>Tue, 15 Dec 2026 18:04:13 +0000</pubDate>
-      <sparkle:version>100</sparkle:version>
-      <sparkle:shortVersionString>0.6.67</sparkle:shortVersionString>
+      <title>Kairos 0.6.68</title>
+      <pubDate>Tue, 15 Dec 2026 18:12:30 +0000</pubDate>
+      <sparkle:version>101</sparkle:version>
+      <sparkle:shortVersionString>0.6.68</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Claude'da açık sohbeti Kairos ikinci kez açmıyor (token tasarrufu)</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.67/Kairos-0.6.67.zip" type="application/octet-stream" sparkle:edSignature="JyOpkxhLOBtgYSC5AmkzShKxOT10MQiyHfqamKJyIJJT5Yh7RhaQEYfwwjghF8YhYAJnufpY2BtozGCg0XDUCA==" length="9773694" />
+      <description><![CDATA[<p>Odak’ta seçtiğin notları Codex veya Claude ile sırayla ilgili sohbetlere yönlendir, denetlenen sonuçları inceleyip onayla. Karar gerektiren işler bekler. Codex’in açtığı ve mesaj yazdığın sohbetler artık Odak’ta görünür.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.68/Kairos-0.6.68.zip" type="application/octet-stream" sparkle:edSignature="iLV9jyHGUNweJO/UwytEes15BgDnmv3ovZyR9CYA5asTikF64MVLgHYlpl8fjDa3wBikVwKokc5y7pWwj+FuBg==" length="10135391" />
     </item>
   </channel>
 </rss>
