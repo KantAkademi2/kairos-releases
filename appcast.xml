@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.72</title>
-      <pubDate>Tue, 15 Dec 2026 21:31:05 +0000</pubDate>
-      <sparkle:version>107</sparkle:version>
-      <sparkle:shortVersionString>0.6.72</sparkle:shortVersionString>
+      <title>Kairos 0.6.73</title>
+      <pubDate>Tue, 15 Dec 2026 22:08:08 +0000</pubDate>
+      <sparkle:version>108</sparkle:version>
+      <sparkle:shortVersionString>0.6.73</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Odak, bağımsız görevleri aynı anda üç sohbete dağıtabiliyor. Bekleyen işi başka sohbete atayabilir, mevcut sonuçları ve teslim kayıtlarını işlemi tekrarlamadan denetleyebilirsin.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.72/Kairos-0.6.72.zip" type="application/octet-stream" sparkle:edSignature="1G9FVrK0kuLued6yVqBvFiAXxcFCuTwikQjD6loFbzjSe3s8tEmmgyZ4BlH0nxYUw1LGD76sm0+75enlgzflBw==" length="11027858" />
+      <description><![CDATA[<p>Odak’ta projenin kalıcı Codex yöneticisiyle konuşabilir, görevleri uygun sohbetlere dağıtabilir ve hangi notların yayına çıktığını kanıtlarıyla sorabilirsin.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.73/Kairos-0.6.73.zip" type="application/octet-stream" sparkle:edSignature="+9AK3ysJr5HHX/agdfoChirfvNKayEe8HQY8JT8ZlZ2m5ecZ/9X8Qj377Vgi8A8ZYhhdOawiKLK3QuCFvj3tDw==" length="11177039" />
     </item>
   </channel>
 </rss>
