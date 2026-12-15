@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.70</title>
-      <pubDate>Tue, 15 Dec 2026 20:28:12 +0000</pubDate>
-      <sparkle:version>105</sparkle:version>
-      <sparkle:shortVersionString>0.6.70</sparkle:shortVersionString>
+      <title>Kairos 0.6.71</title>
+      <pubDate>Tue, 15 Dec 2026 20:54:53 +0000</pubDate>
+      <sparkle:version>106</sparkle:version>
+      <sparkle:shortVersionString>0.6.71</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Odak’ta soruları yanıtla, sıradaki işe geç ve hazır işleri onayla. Deste yanıtları görevleri günceller. Gönderilemeyen işleri tekrar dene, eski teslimleri yeniden yayın yapmadan doğrula.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.70/Kairos-0.6.70.zip" type="application/octet-stream" sparkle:edSignature="eXLWM6Io6bGS4mHC1711kUkMYuy5jxI5Yt/2z02KFlLT1j7+8MLPGhlF7I9Df3Kb7wTSrMlK4Ai5vLmncFPRDA==" length="10776833" />
+      <description><![CDATA[<p>Odak, meşgul bir sohbete verdiğin görevleri saklar ve sohbet hazır olunca sırayla gönderir. Önceki sürümde sohbetin hazır olmadığı için gönderilemeyen görevler de otomatik sıraya alınır.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.71/Kairos-0.6.71.zip" type="application/octet-stream" sparkle:edSignature="lqN2HgXT16gaZp0FZQT4CQTlaOMlXZN1hzOXu4Ct7TG40hK6HwjEfH9wKE39zGpTobRGa8HLSXbMi2YYSjVqCw==" length="10893667" />
     </item>
   </channel>
 </rss>
