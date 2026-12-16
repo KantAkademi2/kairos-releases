@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.80</title>
-      <pubDate>Wed, 16 Dec 2026 22:46:24 +0000</pubDate>
-      <sparkle:version>115</sparkle:version>
-      <sparkle:shortVersionString>0.6.80</sparkle:shortVersionString>
+      <title>Kairos 0.6.81</title>
+      <pubDate>Wed, 16 Dec 2026 23:14:44 +0000</pubDate>
+      <sparkle:version>116</sparkle:version>
+      <sparkle:shortVersionString>0.6.81</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Odak ana sohbetinin Codex’te uzmana devrettiği işler görev olarak kaydedilir. Kairos aynı işi tekrar göndermeden sonucu takip eder ve kanıtı doğrulanan yayınları tamamlananlara taşır.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.80/Kairos-0.6.80.zip" type="application/octet-stream" sparkle:edSignature="TerO4AD1ZGomjqBjKDCfTUVbCndrbEH51v8MS76H9IrXG7w9mtCVBLbN4bsXQZ59wtWBezpQc08hSA2rM+WoCA==" length="12398980" />
+      <description><![CDATA[<p>Odak’ta yönetici gerekçeli dağıtım planlarını okuyabiliyor. Kısa görev başlıkları, sohbetten ilerleme bilgisi ve sıradaki işi bekleten göreve geçiş eklendi. Sayısal denetim güçlendirildi. Toplu teslimde incelemeler yerelde onaylanıyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.81/Kairos-0.6.81.zip" type="application/octet-stream" sparkle:edSignature="y6uGACy1X1IIt+w03KH7cWxXBEnea9xC6d+u8Unua4Rpi8Jh0py89RzBa5xq8tAXZg+rWj3aKkYc9xXc53AlBg==" length="12502935" />
     </item>
   </channel>
 </rss>
