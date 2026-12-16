@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.76</title>
-      <pubDate>Wed, 16 Dec 2026 21:37:20 +0000</pubDate>
-      <sparkle:version>111</sparkle:version>
-      <sparkle:shortVersionString>0.6.76</sparkle:shortVersionString>
+      <title>Kairos 0.6.77</title>
+      <pubDate>Wed, 16 Dec 2026 21:56:15 +0000</pubDate>
+      <sparkle:version>112</sparkle:version>
+      <sparkle:shortVersionString>0.6.77</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Odak’ta ana sohbet ve tamamlanan işler notların yanında. Yöneticiye “Yeni notları çalıştır” yazabilirsin. Gizlediğin projeler not seçimlerinden kalkar ve doğrulanmış yayın kayıtları korunur.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.76/Kairos-0.6.76.zip" type="application/octet-stream" sparkle:edSignature="0da9IEqVS5P/lVw5MB3OtDUSgLDjQ5fAAGftCm1fjhvvw2sH/CyUT+tOyRurhW1RJFEtK0cNMlSLUnDTelEfCQ==" length="11886626" />
+      <description><![CDATA[<p>Claude sohbetlerinde kart artık donmuyor; biten yanıtlar birkaç saniyede görünüyor</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.77/Kairos-0.6.77.zip" type="application/octet-stream" sparkle:edSignature="HL7nW8oAGrDEZ6eOkbpV4vP7H+OT4NU2N3h47wTdTMGBUalg5K5jaIv9Jjww4Hw+3pzr5JJ0CsTKpW3gKLAZDw==" length="11890353" />
     </item>
   </channel>
 </rss>
