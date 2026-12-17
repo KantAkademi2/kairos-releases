@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.84</title>
-      <pubDate>Thu, 17 Dec 2026 10:09:57 +0000</pubDate>
-      <sparkle:version>119</sparkle:version>
-      <sparkle:shortVersionString>0.6.84</sparkle:shortVersionString>
+      <title>Kairos 0.6.85</title>
+      <pubDate>Thu, 17 Dec 2026 10:39:25 +0000</pubDate>
+      <sparkle:version>120</sparkle:version>
+      <sparkle:shortVersionString>0.6.85</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Odak yöneticisi eksik test ortamını hazırlayabilir, geçici PostgreSQL başlatabilir ve atlanan testleri aynı sohbette yeniden denetleyebilir.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.84/Kairos-0.6.84.zip" type="application/octet-stream" sparkle:edSignature="XbnoahFYq0Mpl0yf4ayCqJn2sxTqyJyYQe2uFV4UJTNUtnrNUUkuYBvT3/Z7ze1DcBkqBJ7dIdJu+bX9Kd+mDw==" length="12653123" />
+      <description><![CDATA[<p>Odak teslim sohbetindeki yeni yanıtları takip eder ve doğrulanmış sonuçları ana yöneticiye bildirir. Notun yanından doğrudan ilgili sohbeti açabilirsin.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.85/Kairos-0.6.85.zip" type="application/octet-stream" sparkle:edSignature="lLMB7+wWqlMQuA8cOPl63vlbWiMFkf21aDQrLux+3ElVJiqBuoRAQ8xZWXxYTop5mWFXHYyRHH9Luspe/htuDQ==" length="12832644" />
     </item>
   </channel>
 </rss>
