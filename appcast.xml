@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.90</title>
-      <pubDate>Tue, 22 Dec 2026 11:32:45 +0000</pubDate>
-      <sparkle:version>125</sparkle:version>
-      <sparkle:shortVersionString>0.6.90</sparkle:shortVersionString>
+      <title>Kairos 0.6.91</title>
+      <pubDate>Tue, 22 Dec 2026 13:50:35 +0000</pubDate>
+      <sparkle:version>127</sparkle:version>
+      <sparkle:shortVersionString>0.6.91</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Yeni: Ekip modu (⌃4). Arkadaşının Kairos'unu bir kodla bağla, işi ajanına söyle; onun ajanı yapıp cevabı sana döndürsün. Senden gereken bir adım olursa kart olarak çıkar, bitenler Yapılanlar'da görünür.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.90/Kairos-0.6.90.zip" type="application/octet-stream" sparkle:edSignature="X6a0HU88UHoGhUhZuHZ0/aixVrnY2m01xruBedOC4iHKPd9qALOWM1q+nHl0XIY/SXv+gg7iydvTlZ+AWWRACQ==" length="14782693" />
+      <description><![CDATA[<p>Odak ve Deste'de çöp projeler tek yerde toplanıp gizleniyor. Projeler listesinde kaç sohbet olduğu görünüyor, tek tıkla gizle ya da göster. Odak'ta sıralama seçilebiliyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.91/Kairos-0.6.91.zip" type="application/octet-stream" sparkle:edSignature="d69o0J13jTMdtH2DCDISQFvQQhH1HDbKjK7cYvYiRKKOJuAz6oTXyGcgb334HZb9ecCRRRcz1jQYR6jeE9p+DQ==" length="14759742" />
     </item>
   </channel>
 </rss>
