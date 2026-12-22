@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.93</title>
-      <pubDate>Tue, 22 Dec 2026 14:26:31 +0000</pubDate>
-      <sparkle:version>130</sparkle:version>
-      <sparkle:shortVersionString>0.6.93</sparkle:shortVersionString>
+      <title>Kairos 0.6.94</title>
+      <pubDate>Tue, 22 Dec 2026 15:50:33 +0000</pubDate>
+      <sparkle:version>132</sparkle:version>
+      <sparkle:shortVersionString>0.6.94</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Ekip: ajan işin hangi projede yapılacağını anlayamazsa sana soruyor, seçimini öğrenip bir dahakine sormuyor. Ekip düz sohbet oldu, Enter gönderir, önerilen mesajlar var, Claude ve Codex'ten de “Kairos'tan şuna at” diyebilirsin.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.93/Kairos-0.6.93.zip" type="application/octet-stream" sparkle:edSignature="dv86it1hIrykrFWFjb9eLXIxmEB+E8rwT36eVzra6w+cAVWvQNKVZyz2pYfQN/26l8NH5G3eQ6KBAxBYRb2TDQ==" length="15373323" />
+      <description><![CDATA[<p>Ekip: aynı kişiyle birden çok konuşma, arkadaşının paylaştığı Claude ve Codex sohbetlerini açıp yazma, istenenlerin durumu ve daha az soru</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.94/Kairos-0.6.94.zip" type="application/octet-stream" sparkle:edSignature="T+quUn5bfmjEAkIekZDQXTBrrP3+UaWQjQaZx+9vZVunadz200T9X0g5/eLd5pVvjJ++PWt6efmIXpqV+ClcAg==" length="16075178" />
     </item>
   </channel>
 </rss>
