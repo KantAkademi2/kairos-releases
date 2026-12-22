@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.94</title>
-      <pubDate>Tue, 22 Dec 2026 15:50:33 +0000</pubDate>
-      <sparkle:version>132</sparkle:version>
-      <sparkle:shortVersionString>0.6.94</sparkle:shortVersionString>
+      <title>Kairos 0.6.95</title>
+      <pubDate>Tue, 22 Dec 2026 16:21:34 +0000</pubDate>
+      <sparkle:version>133</sparkle:version>
+      <sparkle:shortVersionString>0.6.95</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Ekip: aynı kişiyle birden çok konuşma, arkadaşının paylaştığı Claude ve Codex sohbetlerini açıp yazma, istenenlerin durumu ve daha az soru</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.94/Kairos-0.6.94.zip" type="application/octet-stream" sparkle:edSignature="T+quUn5bfmjEAkIekZDQXTBrrP3+UaWQjQaZx+9vZVunadz200T9X0g5/eLd5pVvjJ++PWt6efmIXpqV+ClcAg==" length="16075178" />
+      <description><![CDATA[<p>Sohbet bildirimleri: izin istekleri, sorular, biten işler ve hatalar Mac bildirimi olarak gelir. İzni bildirimin üstünden verebilir, soruyu oradan cevaplayabilirsin. Tercihler Kairos menüsünde Bildirimler…</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.95/Kairos-0.6.95.zip" type="application/octet-stream" sparkle:edSignature="E1sWgq8UGwKXWzzMLshAOUFO8UaLWqI14ooISny+nICvfUlQFeb4veIwOwPyR6vnk4AmSqBWwTbaduPW+IXsBw==" length="16549517" />
     </item>
   </channel>
 </rss>
