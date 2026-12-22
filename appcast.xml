@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.92</title>
-      <pubDate>Tue, 22 Dec 2026 14:05:03 +0000</pubDate>
-      <sparkle:version>129</sparkle:version>
-      <sparkle:shortVersionString>0.6.92</sparkle:shortVersionString>
+      <title>Kairos 0.6.93</title>
+      <pubDate>Tue, 22 Dec 2026 14:26:31 +0000</pubDate>
+      <sparkle:version>130</sparkle:version>
+      <sparkle:shortVersionString>0.6.93</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Ekip artık düz sohbet: arkadaşının ajanına yaz, Enter'la gönder; soruya cevap verir, işi yapar, ona özel soruyu ona iletir. Önerilen mesajlar geldi. Claude ve Codex sohbetlerinden de “Kairos'tan şuna at” diyebilirsin, cevap aynı sohbete döner.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.92/Kairos-0.6.92.zip" type="application/octet-stream" sparkle:edSignature="mm5PaRkf9EaUoJUXKvXbG9opNDznhQRrfQIXNYXN/gBp6Du5RipbjD6La6JCHZ3YEGEvTGzjTm1llbSm5lwEDg==" length="15304563" />
+      <description><![CDATA[<p>Ekip: ajan işin hangi projede yapılacağını anlayamazsa sana soruyor, seçimini öğrenip bir dahakine sormuyor. Ekip düz sohbet oldu, Enter gönderir, önerilen mesajlar var, Claude ve Codex'ten de “Kairos'tan şuna at” diyebilirsin.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.93/Kairos-0.6.93.zip" type="application/octet-stream" sparkle:edSignature="dv86it1hIrykrFWFjb9eLXIxmEB+E8rwT36eVzra6w+cAVWvQNKVZyz2pYfQN/26l8NH5G3eQ6KBAxBYRb2TDQ==" length="15373323" />
     </item>
   </channel>
 </rss>
