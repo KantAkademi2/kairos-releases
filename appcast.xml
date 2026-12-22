@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.89</title>
-      <pubDate>Sat, 19 Dec 2026 15:08:54 +0000</pubDate>
-      <sparkle:version>124</sparkle:version>
-      <sparkle:shortVersionString>0.6.89</sparkle:shortVersionString>
+      <title>Kairos 0.6.90</title>
+      <pubDate>Tue, 22 Dec 2026 11:32:45 +0000</pubDate>
+      <sparkle:version>125</sparkle:version>
+      <sparkle:shortVersionString>0.6.90</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Claude ve Codex soruları ve yanıtları sohbet geçmişinde birlikte görünüyor. Sıraya alınan yanıtlar, uygulama kaydı gelene kadar beklemede gösteriliyor. Kapanan formlar yeniden gönderilmiyor.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.89/Kairos-0.6.89.zip" type="application/octet-stream" sparkle:edSignature="qDZ7eQ/yg2BXox56ZfvX7JKFMG58b0QInis3OUQJNCcYfjg3oz/tZxP7uLZustrrNXK8o3h/ipFa13Ig8+iQDA==" length="12921828" />
+      <description><![CDATA[<p>Yeni: Ekip modu (⌃4). Arkadaşının Kairos'unu bir kodla bağla, işi ajanına söyle; onun ajanı yapıp cevabı sana döndürsün. Senden gereken bir adım olursa kart olarak çıkar, bitenler Yapılanlar'da görünür.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.90/Kairos-0.6.90.zip" type="application/octet-stream" sparkle:edSignature="X6a0HU88UHoGhUhZuHZ0/aixVrnY2m01xruBedOC4iHKPd9qALOWM1q+nHl0XIY/SXv+gg7iydvTlZ+AWWRACQ==" length="14782693" />
     </item>
   </channel>
 </rss>
