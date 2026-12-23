@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.96</title>
-      <pubDate>Tue, 22 Dec 2026 16:52:18 +0000</pubDate>
-      <sparkle:version>134</sparkle:version>
-      <sparkle:shortVersionString>0.6.96</sparkle:shortVersionString>
+      <title>Kairos 0.6.97</title>
+      <pubDate>Wed, 23 Dec 2026 13:58:17 +0000</pubDate>
+      <sparkle:version>136</sparkle:version>
+      <sparkle:shortVersionString>0.6.97</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Ekip: kişi sayfasında kim kime ne açmış, çok projeli işler sormadan, bulunan cevap hemen gidiyor</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.96/Kairos-0.6.96.zip" type="application/octet-stream" sparkle:edSignature="giLLThMHRuux+pZKQExAKW/gpnOBLEfj+MKF2uA/sxk+Yfeb7W9voYG9KXfzSzY4aF2Fz+m+BgWBOrbowBlDDQ==" length="16746952" />
+      <description><![CDATA[<p>Eski sohbetler artık yeni bitmiş gibi bildirim göndermiyor. Biten bir iş de ikinci kez haber vermiyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.97/Kairos-0.6.97.zip" type="application/octet-stream" sparkle:edSignature="cXE6GvB6JF5wbh8HwOTC+eiiddmSqqVyeF1fTGSYayksPxiQpK/k6dZ+Bc/MgiyrjEP/PTAb40E1iq14Wg+6AQ==" length="16766170" />
     </item>
   </channel>
 </rss>
