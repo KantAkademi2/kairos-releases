@@ -4,13 +4,13 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.98</title>
-      <pubDate>Wed, 23 Dec 2026 19:42:33 +0000</pubDate>
-      <sparkle:version>137</sparkle:version>
-      <sparkle:shortVersionString>0.6.98</sparkle:shortVersionString>
+      <title>Kairos 0.6.99</title>
+      <pubDate>Wed, 23 Dec 2026 22:30:09 +0000</pubDate>
+      <sparkle:version>153</sparkle:version>
+      <sparkle:shortVersionString>0.6.99</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Ekip: onay, birleştirme ve yayın isteklerini ajanın kendi yapar; sana kalan istekte “Ajanım yapsın” düğmesi</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.98/Kairos-0.6.98.zip" type="application/octet-stream" sparkle:edSignature="oxxPxCaNnuYgB/tyhIkTBd2O4Q1OUqe8hmZTYrTzuL9crixzltfxO1TNQX67lzbRWohQREvxn65+E/QNHy1FDQ==" length="16827537" />
+      <description><![CDATA[<p>Kairos sadeleşti: Deste yalnızca seni bekleyenleri sayıyor, filtreler tek düğmede; Odak dar pencerede bozulmuyor; Pano'nun üstü tek satır; bütün ayarlar ⌘, ile tek pencerede; menüler Türkçe.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.99/Kairos-0.6.99.zip" type="application/octet-stream" sparkle:edSignature="q4y47hiyv0YsCa8Z/1W06o3Xj1oCHbwFKjJwiuAXB44MJtbZofmmvSRLkYRw1Y4G6+WZa4yZJYP58kRQr44GDw==" length="17216482" />
     </item>
   </channel>
 </rss>
