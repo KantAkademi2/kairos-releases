@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.109</title>
-      <pubDate>Thu, 24 Dec 2026 20:36:22 +0000</pubDate>
-      <sparkle:version>181</sparkle:version>
-      <sparkle:shortVersionString>0.6.109</sparkle:shortVersionString>
+      <title>Kairos 0.6.110</title>
+      <pubDate>Thu, 24 Dec 2026 20:53:45 +0000</pubDate>
+      <sparkle:version>182</sparkle:version>
+      <sparkle:shortVersionString>0.6.110</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>You can now send us feedback from Kairos (Help menu or Settings). You can also choose to share anonymous usage; it asks first.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Kairos'tan bize geri bildirim yazabilirsin (Yardım menüsü ya da Ayarlar). İstersen kullanımını isimsiz paylaşabilirsin, önce sorar.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.109/Kairos-0.6.109.zip" type="application/octet-stream" sparkle:edSignature="mQOUoU/GeGcffeSykntHz6yMGkGEtO1p0tC/1nElqC9lI4dQfHPyZ9jasnBCVPevVvlRlN0PT1mDeXpocN3HDw==" length="19881725" />
+      <description xml:lang="en"><![CDATA[<p>Your Mac is ready for hiding projects from your phone too (the new phone app comes separately)</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Projeleri telefondan da gizleyip geri getirebilmen için Mac tarafı hazır (telefon uygulamasının yeni sürümü ayrıca gelecek)</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.110/Kairos-0.6.110.zip" type="application/octet-stream" sparkle:edSignature="d/X/Da+9WoONh6FipEoVmStBdxkUiqkTS6xK4iZ5Xcj/eboo2HRqejjrpeKHIm33rTIvgt3ZuUYubQt95ZhCCg==" length="19917853" />
     </item>
   </channel>
 </rss>
