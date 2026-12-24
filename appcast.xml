@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.103</title>
-      <pubDate>Thu, 24 Dec 2026 12:09:30 +0000</pubDate>
-      <sparkle:version>160</sparkle:version>
-      <sparkle:shortVersionString>0.6.103</sparkle:shortVersionString>
+      <title>Kairos 0.6.104</title>
+      <pubDate>Thu, 24 Dec 2026 14:32:19 +0000</pubDate>
+      <sparkle:version>166</sparkle:version>
+      <sparkle:shortVersionString>0.6.104</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Cards in the Deck now slide without stuttering: the next one is ready underneath. New app icon.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Destede kartlar artık takılmadan kayıyor: sıradaki kart altta hazır bekliyor. Yeni uygulama ikonu.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.103/Kairos-0.6.103.zip" type="application/octet-stream" sparkle:edSignature="51YsZYFg72HMrGk7w6JAxWqVjXenMQQDpkQD/7i9NbjNkNTfBasi6sXKeME2yd0nAaeNRpA8Czz9rUMpu6tqBA==" length="18378506" />
+      <description xml:lang="en"><![CDATA[<p>Fixes and improvements.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Kairos'un artık kendi renkleri var: gece laciverti ve ay. Koyu tema geceye döndü, deste bitince robot aya iniyor, Ekip'te her ajan bir robot. İlk açılışta sekmeleri anlatan aya iniş turu ve uydurma sohbetlerle gezilen örnek mod geldi (Yardım menüsünde). Önerilen cevaplar Ayarlar'dan kapatılabiliyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.104/Kairos-0.6.104.zip" type="application/octet-stream" sparkle:edSignature="CFIN4eqN8AqFvMLZJsVPY8fUw3vFK0JKDpF1fnLyxO2SeDvtL3+Glk3wUrLw1T93idL1a8C+XfL2+TGFJa0yBA==" length="18933872" />
     </item>
   </channel>
 </rss>
