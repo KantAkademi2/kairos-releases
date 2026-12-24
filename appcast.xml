@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.107</title>
-      <pubDate>Thu, 24 Dec 2026 15:34:05 +0000</pubDate>
-      <sparkle:version>172</sparkle:version>
-      <sparkle:shortVersionString>0.6.107</sparkle:shortVersionString>
+      <title>Kairos 0.6.108</title>
+      <pubDate>Thu, 24 Dec 2026 19:24:19 +0000</pubDate>
+      <sparkle:version>180</sparkle:version>
+      <sparkle:shortVersionString>0.6.108</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Team now works from your iPhone and iPad too. The phone app's update comes separately through TestFlight.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Ekip artık iPhone ve iPad'den de kullanılabiliyor. Telefon uygulamasının güncellemesi TestFlight ile ayrıca gelecek.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.107/Kairos-0.6.107.zip" type="application/octet-stream" sparkle:edSignature="PA4ItNGLYUwvoUPxIeSxe8lNCSNRT2rTVEvQqhpWwk4lDoog6CDQh82i/oUs39XxqSmhAD/si1meGEDITxxHAg==" length="19681765" />
+      <description xml:lang="en"><![CDATA[<p>Fixes and improvements.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Kairos artık çok daha hızlı açılıyor: en yeni sohbetlerin birkaç saniyede ekranda, eskiler arkadan geliyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.108/Kairos-0.6.108.zip" type="application/octet-stream" sparkle:edSignature="wanLboZsqzIys5R9ODYKC7+nP1/HMuXb+u/smCAtwL6PZdAI6wzAP5FPsvo2umQD0fSWbx3/gf1uOd4MAy7bCg==" length="19740990" />
     </item>
   </channel>
 </rss>
