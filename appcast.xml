@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.105</title>
-      <pubDate>Thu, 24 Dec 2026 14:50:31 +0000</pubDate>
-      <sparkle:version>167</sparkle:version>
-      <sparkle:shortVersionString>0.6.105</sparkle:shortVersionString>
+      <title>Kairos 0.6.106</title>
+      <pubDate>Thu, 24 Dec 2026 15:09:42 +0000</pubDate>
+      <sparkle:version>168</sparkle:version>
+      <sparkle:shortVersionString>0.6.106</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Fixes and improvements.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Ekip: arkadaşının sana açtığı sohbetlere Claude ve Codex'ten de bakıp yazabilirsin, cevap aynı sohbete döner. Açtığın eski sohbetler artık listeden kaybolmuyor</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.105/Kairos-0.6.105.zip" type="application/octet-stream" sparkle:edSignature="QapJMkZ7QPPLp5chYHsf0kURbSzEM0CqAIHu+rhgYoSWgsbNS4rmFDKLd0vwUX/BXvhycPyFhHntw6hePfwTAg==" length="19052416" />
+      <description xml:lang="en"><![CDATA[<p>The iPhone tab shows only once a phone is paired, and the Codex permission bridge is now in Settings › Permissions.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>iPhone sekmesi yalnızca telefon eşleştirenlere görünüyor; Codex izin köprüsü artık Ayarlar › İzinler'de.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.106/Kairos-0.6.106.zip" type="application/octet-stream" sparkle:edSignature="EPHBja2XTq7fuViL6NmQAKT2r0sD+j+uxGNcEzEP/i8XRidxCYLfRaSyhCUfwggMgGzRM21zsHWn2r7LXXKZDA==" length="19065979" />
     </item>
   </channel>
 </rss>
