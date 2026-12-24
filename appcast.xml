@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.108</title>
-      <pubDate>Thu, 24 Dec 2026 19:24:19 +0000</pubDate>
-      <sparkle:version>180</sparkle:version>
-      <sparkle:shortVersionString>0.6.108</sparkle:shortVersionString>
+      <title>Kairos 0.6.109</title>
+      <pubDate>Thu, 24 Dec 2026 20:36:22 +0000</pubDate>
+      <sparkle:version>181</sparkle:version>
+      <sparkle:shortVersionString>0.6.109</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Fixes and improvements.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Kairos artık çok daha hızlı açılıyor: en yeni sohbetlerin birkaç saniyede ekranda, eskiler arkadan geliyor.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.108/Kairos-0.6.108.zip" type="application/octet-stream" sparkle:edSignature="wanLboZsqzIys5R9ODYKC7+nP1/HMuXb+u/smCAtwL6PZdAI6wzAP5FPsvo2umQD0fSWbx3/gf1uOd4MAy7bCg==" length="19740990" />
+      <description xml:lang="en"><![CDATA[<p>You can now send us feedback from Kairos (Help menu or Settings). You can also choose to share anonymous usage; it asks first.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Kairos'tan bize geri bildirim yazabilirsin (Yardım menüsü ya da Ayarlar). İstersen kullanımını isimsiz paylaşabilirsin, önce sorar.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.109/Kairos-0.6.109.zip" type="application/octet-stream" sparkle:edSignature="mQOUoU/GeGcffeSykntHz6yMGkGEtO1p0tC/1nElqC9lI4dQfHPyZ9jasnBCVPevVvlRlN0PT1mDeXpocN3HDw==" length="19881725" />
     </item>
   </channel>
 </rss>
