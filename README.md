@@ -1,17 +1,23 @@
 # Kairos
 
-**Kairos (καιρός):** Antik Yunanca'da "tam doğru an".
+**All your Claude Code and Codex chats, in one place.** For Mac.
 
-Kairos, Claude Code ve Codex'te cevabını bekleyen sohbetleri tek tek kart olarak gösteren bir macOS uygulaması. Kartı sağa kaydırınca okundu olur, sola kaydırınca okunmadı olarak kalır.
+Kairos isn't another agent. It brings the chats you already have together, shows you which one needs you, and lets you answer right there.
 
-Bu repo sadece **indirmeler ve otomatik güncellemeler** için. Kod ayrı ve private.
+- **Deck:** go through the chats that need you, one card at a time
+- **Focus:** a project's chats in order, with notes you can have done
+- **Board:** sort chats into your own categories
+- **Team:** see teammates' chats and let your agents talk to theirs
 
-## Kurulum
+## Install
 
-1. [Son sürümü indir](../../releases/latest) (`Kairos-x.y.z.dmg`).
-2. DMG'yi aç, Kairos'u Uygulamalar klasörüne sürükle.
-3. Kairos yeni sürümleri kendisi bulur ve kurmayı önerir. Menüden "Güncellemeleri denetle…" ile elle de bakabilirsin.
+1. [Download Kairos.dmg](https://github.com/KantAkademi2/kairos-releases/releases/latest/download/Kairos.dmg)
+2. Open it and drag Kairos to Applications
 
-Gerekenler: macOS 14+. Claude Code sohbetlerine cevap vermek için `claude` CLI'si kurulu ve giriş yapılmış olmalı. Codex için ChatGPT uygulaması yeterli.
+Kairos finds new versions by itself and offers to install them.
 
-`appcast.xml`, uygulamanın güncellemeleri kontrol ettiği listedir (Sparkle).
+**You need** macOS 14 or later. For Claude Code chats, the `claude` command, signed in. For Codex chats, the ChatGPT app. Want to look around first? Choose *Help › Look around with sample chats*.
+
+Kairos reads the chat files already on your Mac and replies through your own Claude Code and Codex. There's no Kairos account.
+
+This repository holds downloads and the update feed (`appcast.xml`) only. *Kairos (καιρός) is Greek for the right moment.* Made by Kant Labs; not affiliated with Anthropic or OpenAI.
