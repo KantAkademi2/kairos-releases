@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.110</title>
-      <pubDate>Thu, 24 Dec 2026 20:53:45 +0000</pubDate>
-      <sparkle:version>182</sparkle:version>
-      <sparkle:shortVersionString>0.6.110</sparkle:shortVersionString>
+      <title>Kairos 0.6.111</title>
+      <pubDate>Thu, 24 Dec 2026 23:21:00 +0000</pubDate>
+      <sparkle:version>184</sparkle:version>
+      <sparkle:shortVersionString>0.6.111</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Your Mac is ready for hiding projects from your phone too (the new phone app comes separately)</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Projeleri telefondan da gizleyip geri getirebilmen için Mac tarafı hazır (telefon uygulamasının yeni sürümü ayrıca gelecek)</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.110/Kairos-0.6.110.zip" type="application/octet-stream" sparkle:edSignature="d/X/Da+9WoONh6FipEoVmStBdxkUiqkTS6xK4iZ5Xcj/eboo2HRqejjrpeKHIm33rTIvgt3ZuUYubQt95ZhCCg==" length="19917853" />
+      <description xml:lang="en"><![CDATA[<p>Kairos uses far less processor time while Pano is open.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Pano açıkken Kairos işlemciyi çok daha az yoruyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.111/Kairos-0.6.111.zip" type="application/octet-stream" sparkle:edSignature="IGX4oWvgIhbeVn7bUlKCbbMM/WAMnD4a/LNB7hV8DBkigo6RSCAQuOfSCGH7pBlRmkhCeuod5wO/acUWwu68Bg==" length="19922457" />
     </item>
   </channel>
 </rss>
