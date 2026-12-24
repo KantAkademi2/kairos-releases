@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.106</title>
-      <pubDate>Thu, 24 Dec 2026 15:09:42 +0000</pubDate>
-      <sparkle:version>168</sparkle:version>
-      <sparkle:shortVersionString>0.6.106</sparkle:shortVersionString>
+      <title>Kairos 0.6.107</title>
+      <pubDate>Thu, 24 Dec 2026 15:34:05 +0000</pubDate>
+      <sparkle:version>172</sparkle:version>
+      <sparkle:shortVersionString>0.6.107</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>The iPhone tab shows only once a phone is paired, and the Codex permission bridge is now in Settings › Permissions.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>iPhone sekmesi yalnızca telefon eşleştirenlere görünüyor; Codex izin köprüsü artık Ayarlar › İzinler'de.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.106/Kairos-0.6.106.zip" type="application/octet-stream" sparkle:edSignature="EPHBja2XTq7fuViL6NmQAKT2r0sD+j+uxGNcEzEP/i8XRidxCYLfRaSyhCUfwggMgGzRM21zsHWn2r7LXXKZDA==" length="19065979" />
+      <description xml:lang="en"><![CDATA[<p>Team now works from your iPhone and iPad too. The phone app's update comes separately through TestFlight.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Ekip artık iPhone ve iPad'den de kullanılabiliyor. Telefon uygulamasının güncellemesi TestFlight ile ayrıca gelecek.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.107/Kairos-0.6.107.zip" type="application/octet-stream" sparkle:edSignature="PA4ItNGLYUwvoUPxIeSxe8lNCSNRT2rTVEvQqhpWwk4lDoog6CDQh82i/oUs39XxqSmhAD/si1meGEDITxxHAg==" length="19681765" />
     </item>
   </channel>
 </rss>
