@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.113</title>
-      <pubDate>Fri, 25 Dec 2026 09:43:57 +0000</pubDate>
-      <sparkle:version>186</sparkle:version>
-      <sparkle:shortVersionString>0.6.113</sparkle:shortVersionString>
+      <title>Kairos 0.6.114</title>
+      <pubDate>Fri, 25 Dec 2026 10:23:27 +0000</pubDate>
+      <sparkle:version>187</sparkle:version>
+      <sparkle:shortVersionString>0.6.114</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Team: pick whether Claude or Codex does the job on your teammate's Mac; if you don't, Codex takes over when Claude's limit runs out. Messages you write in a teammate's chat no longer drop out of sight</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Ekip: işi arkadaşının Mac'inde Claude mu Codex mi yapsın seçebilirsin; seçmezsen Claude'un limiti dolunca Codex devam eder. Arkadaşının sohbetine yazdığın mesaj da artık gözden kaybolmuyor</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.113/Kairos-0.6.113.zip" type="application/octet-stream" sparkle:edSignature="ZFOuYWul1v0qV1rEi9BKO+VNQbe7s1U5iIn/am+ml9Kt76BXfkZ/x5rvBvhNt6SLx9hcMJg75jyBbhYRti4tBQ==" length="20417973" />
+      <description xml:lang="en"><![CDATA[<p>Kairos uses far less processor time while it keeps up with your chats in the background.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Kairos arka planda sohbetleri tararken bilgisayarı çok daha az yoruyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.114/Kairos-0.6.114.zip" type="application/octet-stream" sparkle:edSignature="WE1sYnV9MIwF0PQsT9jA3n8mQfiK4VOHdfo3cxb1jhj/PYHIOf5wlQVJOcyLn+8yI24WxzNU2zrzIsCAcaQICA==" length="20467050" />
     </item>
   </channel>
 </rss>
