@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.115</title>
-      <pubDate>Fri, 25 Dec 2026 13:52:42 +0000</pubDate>
-      <sparkle:version>188</sparkle:version>
-      <sparkle:shortVersionString>0.6.115</sparkle:shortVersionString>
+      <title>Kairos 0.6.116</title>
+      <pubDate>Fri, 25 Dec 2026 14:53:54 +0000</pubDate>
+      <sparkle:version>190</sparkle:version>
+      <sparkle:shortVersionString>0.6.116</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Team keeps messages in order and saves drafts and attachments per conversation. Switching chats is easier in narrow windows. Deck counts all remaining cards. Search and select a project in Quick Note with ⌃Space.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Ekip’te mesaj sırası korunuyor, taslaklar ve ekler kendi konuşmasında kalıyor. Dar pencerede sohbet değiştirmek kolaylaştı. Deste artık kalan tüm kartları sayıyor. ⌃Space ile açılan hızlı notta proje arayıp seçebilirsin.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.115/Kairos-0.6.115.zip" type="application/octet-stream" sparkle:edSignature="O4/lVexGQJvrvrMqX7bW+FHOKMhKBdhweEtWrjLsJGeH5qQSWyuOl+ZM9csS4TOaQpKW5p3XSGceMLns5gHpBw==" length="20768634" />
+      <description xml:lang="en"><![CDATA[<p>In Team, resume older jobs that hit Claude’s usage limit with Codex. Find paused jobs on your teammate’s page. Automatic jobs start in General when the project is unclear.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Ekip’te Claude limitine takılan eski işleri de Codex’le sürdürebilirsin. Kişi sayfasında limit nedeniyle duran işleri görebilirsin. Otomatik işler klasör seçimi için beklemiyor. Proje belirsizse Genel’de başlıyor.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.116/Kairos-0.6.116.zip" type="application/octet-stream" sparkle:edSignature="e6qxlLTrd1hQ9eJ9LP+pKi4o59NKOushGcxwLYaNyDz8/sp/vvv7b/f+ICTx+LAaolvb1j9AnoO+Y0nEuumcAg==" length="20873700" />
     </item>
   </channel>
 </rss>
