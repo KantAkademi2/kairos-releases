@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.114</title>
-      <pubDate>Fri, 25 Dec 2026 10:23:27 +0000</pubDate>
-      <sparkle:version>187</sparkle:version>
-      <sparkle:shortVersionString>0.6.114</sparkle:shortVersionString>
+      <title>Kairos 0.6.115</title>
+      <pubDate>Fri, 25 Dec 2026 13:52:42 +0000</pubDate>
+      <sparkle:version>188</sparkle:version>
+      <sparkle:shortVersionString>0.6.115</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Kairos uses far less processor time while it keeps up with your chats in the background.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Kairos arka planda sohbetleri tararken bilgisayarı çok daha az yoruyor.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.114/Kairos-0.6.114.zip" type="application/octet-stream" sparkle:edSignature="WE1sYnV9MIwF0PQsT9jA3n8mQfiK4VOHdfo3cxb1jhj/PYHIOf5wlQVJOcyLn+8yI24WxzNU2zrzIsCAcaQICA==" length="20467050" />
+      <description xml:lang="en"><![CDATA[<p>Team keeps messages in order and saves drafts and attachments per conversation. Switching chats is easier in narrow windows. Deck counts all remaining cards. Search and select a project in Quick Note with ⌃Space.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Ekip’te mesaj sırası korunuyor, taslaklar ve ekler kendi konuşmasında kalıyor. Dar pencerede sohbet değiştirmek kolaylaştı. Deste artık kalan tüm kartları sayıyor. ⌃Space ile açılan hızlı notta proje arayıp seçebilirsin.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.115/Kairos-0.6.115.zip" type="application/octet-stream" sparkle:edSignature="O4/lVexGQJvrvrMqX7bW+FHOKMhKBdhweEtWrjLsJGeH5qQSWyuOl+ZM9csS4TOaQpKW5p3XSGceMLns5gHpBw==" length="20768634" />
     </item>
   </channel>
 </rss>
