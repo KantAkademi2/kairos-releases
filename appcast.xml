@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.118</title>
-      <pubDate>Sat, 26 Dec 2026 00:18:42 +0000</pubDate>
-      <sparkle:version>192</sparkle:version>
-      <sparkle:shortVersionString>0.6.118</sparkle:shortVersionString>
+      <title>Kairos 0.6.119</title>
+      <pubDate>Sat, 26 Dec 2026 18:37:27 +0000</pubDate>
+      <sparkle:version>194</sparkle:version>
+      <sparkle:shortVersionString>0.6.119</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Fixed a freeze when swiping rapidly through Deck. Previews load in the background and images stored only in the cloud no longer download automatically.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Deste’de hızlı kaydırırken görsel eklerin arayüzü kilitlemesi giderildi. Önizlemeler arka planda hazırlanıyor. Yalnızca bulutta duran görseller otomatik indirilmiyor.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.118/Kairos-0.6.118.zip" type="application/octet-stream" sparkle:edSignature="P9TDdTO7VRJFViit2uB6Qgb6j1Mr8svqk0UUVwbTI7ur2WH8chdB9fRCJV3Kxhcm+FI5tsoXl34lFyCQdTEzBg==" length="21035224" />
+      <description xml:lang="en"><![CDATA[<p>Continue long Claude chats in Kairos or send your message when the current turn ends. Claude and Codex answers survive card changes. Retry undelivered permission decisions. Rapid deck swipes are smoother.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Uzun Claude sohbetlerine Kairos’ta devam edebilir, Claude çalışırken mesajını tur sonuna bırakabilirsin. Claude ve Codex sorularında seçimler korunur. İletilemeyen izinler yeniden denenebilir. Deste’de seri kaydırma hızlandı.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.119/Kairos-0.6.119.zip" type="application/octet-stream" sparkle:edSignature="VvyRQkVwWN036Hdu6I1L8bLh3Gr2whd2ju8pcCC8L61BzZ61Q9csKpTqGEfY2F5XY7MoQMgJp+Jk/BDj7UwKCQ==" length="21490027" />
     </item>
   </channel>
 </rss>
