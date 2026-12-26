@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.122</title>
-      <pubDate>Sat, 26 Dec 2026 21:13:14 +0000</pubDate>
-      <sparkle:version>197</sparkle:version>
-      <sparkle:shortVersionString>0.6.122</sparkle:shortVersionString>
+      <title>Kairos 0.6.123</title>
+      <pubDate>Sat, 26 Dec 2026 21:27:48 +0000</pubDate>
+      <sparkle:version>198</sparkle:version>
+      <sparkle:shortVersionString>0.6.123</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Use the paper plane or ⇧⌘Enter to try sending to a running Claude Code chat while another is selected. When both live chats are in the sidebar, Kairos checks the destination in the background and tries to return to the previous chat. Claude may mark the chat as read. Queueing requires a queue action in Claude.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Claude Code’da başka bir sohbet seçiliyken kâğıt uçak veya ⇧⌘Enter ile çalışan sohbete mesaj iletmeyi deneyebilirsin. İki canlı sohbet de yan panelde görünüyorsa Kairos hedefi arka planda doğrular ve önceki sohbete dönmeyi dener. Claude sohbeti okundu sayabilir. Sıraya eklemek için Claude’un ilgili düğmeyi sunması gerekir.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.122/Kairos-0.6.122.zip" type="application/octet-stream" sparkle:edSignature="n0rcamkfYpPN1LqG075S8KjC2NpkeZovRI+wh63KW5uODindGZbtp2T0CkDfLZi5+/RsP3U6HmR40QYZyHrgDQ==" length="21875906" />
+      <description xml:lang="en"><![CDATA[<p>The Deck now shows interim messages by default, recovers more of long Codex replies and moves cards more smoothly.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Deste’de son turun ara mesajları artık açık geliyor. Uzun Codex yanıtlarında büyük araç çıktılarının arkasında kalan mesajlar da görünüyor. Kart sürükleme ve seri geçişler daha akıcı.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.123/Kairos-0.6.123.zip" type="application/octet-stream" sparkle:edSignature="lygP+OEYyHJqr8jtVb0d1WCa3qAJrJWKrJZoV5nV7v99b29kAnR2rdTf4UDH9IH2DJOPSPalY2Wy8RtQwghbCQ==" length="21896484" />
     </item>
   </channel>
 </rss>
