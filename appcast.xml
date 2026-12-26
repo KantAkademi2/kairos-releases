@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.120</title>
-      <pubDate>Sat, 26 Dec 2026 19:21:30 +0000</pubDate>
-      <sparkle:version>195</sparkle:version>
-      <sparkle:shortVersionString>0.6.120</sparkle:shortVersionString>
+      <title>Kairos 0.6.121</title>
+      <pubDate>Sat, 26 Dec 2026 20:38:17 +0000</pubDate>
+      <sparkle:version>196</sparkle:version>
+      <sparkle:shortVersionString>0.6.121</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Enable note delivery in Settings to send text to an open Claude session and see cache usage on its first request. Kairos reconnects to live Claude questions and permission requests after an interruption. Answer supported single-question Codex forms from the Mac card.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Ayarlar’daki not iletimiyle açık Claude oturumuna metin bırakabilir ve ilk isteğin önbellek kullanımını görebilirsin. Kairos bağlantı kesilince hâlâ açık Claude sorularını ve izinlerini yeniden bulur. Desteklenen tek sorulu Codex formlarını Mac kartından yanıtlayabilirsin.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.120/Kairos-0.6.120.zip" type="application/octet-stream" sparkle:edSignature="5i9FsHCfUOtIUh5cOoM3os8QRn8s6h4oA3ASnbIT3bDan1+44uTNCe2r4inw3PehsVwEyJdh7xTTpV1lix7WCA==" length="21640053" />
+      <description xml:lang="en"><![CDATA[<p>Use the paper plane or ⇧⌘Enter to send text to the selected Claude Code chat in the background. Queueing requires Claude’s queue button and macOS Accessibility access. Kairos keeps your draft if delivery can’t be verified.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Claude’un Code sekmesinde seçili sohbete, pencereyi öne getirmeden metin göndermeyi deneyebilirsin. Kâğıt uçak veya ⇧⌘Enter ile açık oturuma ilet. Sıraya ekleme için Claude’un kuyruk düğmesi ve Mac’te Erişilebilirlik izni gerekir. Kairos teslimi doğrulayamazsa taslağını saklar.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.121/Kairos-0.6.121.zip" type="application/octet-stream" sparkle:edSignature="VHshz5EJIRVqeu7SkOueHMnP4m069O6vOa+X3+7lUVtTTdmHvoIxZubWCf7RIDDNt8+tl5CiCy+xvhZWw9DgBg==" length="21799678" />
     </item>
   </channel>
 </rss>
