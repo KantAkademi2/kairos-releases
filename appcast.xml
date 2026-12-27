@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.127</title>
-      <pubDate>Sun, 27 Dec 2026 13:30:25 +0000</pubDate>
-      <sparkle:version>202</sparkle:version>
-      <sparkle:shortVersionString>0.6.127</sparkle:shortVersionString>
+      <title>Kairos 0.6.128</title>
+      <pubDate>Sun, 27 Dec 2026 13:55:24 +0000</pubDate>
+      <sparkle:version>203</sparkle:version>
+      <sparkle:shortVersionString>0.6.128</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Kairos now supports personal API keys from Claude Console. Summary import also blocks text containing these credentials.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Claude Console’dan alınan yeni kişisel API anahtarlarını Kairos’ta kullanabilirsin. Özet aktarımı bu anahtarları içeren metinleri de engeller.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.127/Kairos-0.6.127.zip" type="application/octet-stream" sparkle:edSignature="Rb+fkVfih9vBn/vfdsXxWzt5psAy9meZceuTorGXm8XqzcTOg5zniDoNhoBQRA3YEzNDlR8zQo0BUYzWELj0AQ==" length="22416596" />
+      <description xml:lang="en"><![CDATA[<p>See whether your next message uses your Claude subscription or API credits and how to send it. Kairos verifies restored files after compaction and lets you review a draft again after closing Claude.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Claude mesaj kutusunda sonraki mesajın aboneliği mi API’yi mi kullanacağını ve nasıl göndereceğini görebilirsin. Özet sonrası geri yüklenen dosyalar doğrulanır. Oturum kapanınca taslağını tekrar inceleyebilirsin.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.128/Kairos-0.6.128.zip" type="application/octet-stream" sparkle:edSignature="oYPyC7jq6jKoHOE/sIrOJ6FKXL1m+cexyEUOA7n4Cs4KQB3uNCWoDk78j3Yf9k26X0782XpoZAVq/02WIJoCCg==" length="22451410" />
     </item>
   </channel>
 </rss>
