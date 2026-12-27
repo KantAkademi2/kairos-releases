@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.125</title>
-      <pubDate>Sun, 27 Dec 2026 12:33:07 +0000</pubDate>
-      <sparkle:version>200</sparkle:version>
-      <sparkle:shortVersionString>0.6.125</sparkle:shortVersionString>
+      <title>Kairos 0.6.126</title>
+      <pubDate>Sun, 27 Dec 2026 12:56:27 +0000</pubDate>
+      <sparkle:version>201</sparkle:version>
+      <sparkle:shortVersionString>0.6.126</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Switch between a Claude subscription and API billing from the Claude menu in personal Claude Code chats. Confirm each paid message. Switching stops when context reaches 150,000 tokens or its size cannot be verified. Compact with your subscription to continue in the same session.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Kişisel Claude Code sohbetlerinde mesaj kutusundaki Claude menüsünden abonelik ve API arasında geçebilirsin. Kairos ücretli mesajları tek tek onaylatır. Bağlam 150 bin token’a ulaştığında veya ölçülemediğinde geçiş durur. Uzun sohbeti aboneliğinle özetleyip aynı kayıttan devam edebilirsin.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.125/Kairos-0.6.125.zip" type="application/octet-stream" sparkle:edSignature="04B5FXLPBX9mOWqN+Xcvu3yxt+DtgABsq9kUYSbVNMm43ksNyCWLWbeXbDwWJXkrd/jXhOM+wfdBBLzn35ZrCg==" length="22187488" />
+      <description xml:lang="en"><![CDATA[<p>When Claude reaches its limit, use Codex to draft a short summary of a personal Claude Code chat. Review and approve it before using the experimental import in the same closed session. You can also check model list access for your API key from the Claude menu.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Claude limitin dolduğunda kişisel Claude Code sohbetlerinde Codex ile kısa bir özet hazırlayabilirsin. Deneysel aktarım, kontrol edip onayladığın özeti aynı kapalı oturuma uygular. Claude menüsünden API anahtarının model listesine erişimini de sınayabilirsin.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.126/Kairos-0.6.126.zip" type="application/octet-stream" sparkle:edSignature="f3wTmnqA3y0z/XYsmq2vemyP3VgcR/OS8VCVL2t6L2dTnfNKzr9aaCQ3TIPCpbJljKIvllLznOaApcZlnj+QBg==" length="22415419" />
     </item>
   </channel>
 </rss>
