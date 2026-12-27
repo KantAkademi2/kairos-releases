@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.123</title>
-      <pubDate>Sat, 26 Dec 2026 21:27:48 +0000</pubDate>
-      <sparkle:version>198</sparkle:version>
-      <sparkle:shortVersionString>0.6.123</sparkle:shortVersionString>
+      <title>Kairos 0.6.124</title>
+      <pubDate>Sun, 27 Dec 2026 12:18:08 +0000</pubDate>
+      <sparkle:version>199</sparkle:version>
+      <sparkle:shortVersionString>0.6.124</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>The Deck now shows interim messages by default, recovers more of long Codex replies and moves cards more smoothly.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Deste’de son turun ara mesajları artık açık geliyor. Uzun Codex yanıtlarında büyük araç çıktılarının arkasında kalan mesajlar da görünüyor. Kart sürükleme ve seri geçişler daha akıcı.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.123/Kairos-0.6.123.zip" type="application/octet-stream" sparkle:edSignature="lygP+OEYyHJqr8jtVb0d1WCa3qAJrJWKrJZoV5nV7v99b29kAnR2rdTf4UDH9IH2DJOPSPalY2Wy8RtQwghbCQ==" length="21896484" />
+      <description xml:lang="en"><![CDATA[<p>Kairos now shows the last reported reset time after a Claude usage limit. Once the limit resets, send a new message to the open chat or resume a closed session with the same ID from Kairos. Review the usage notice before reloading a long conversation.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Claude son denemede limit bildirdiyse Kairos artık kayıttaki yenilenme zamanını gösterir. Limit yenilendiğinde yeni mesajını açık sohbete gönderebilir veya kapanmış oturumu aynı kimlikle Kairos’tan sürdürebilirsin. Uzun geçmişleri yeniden yüklemeden önce kullanım uyarısını kontrol et.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.124/Kairos-0.6.124.zip" type="application/octet-stream" sparkle:edSignature="npIC90x0subeUSBO0j6S+m/l5+SH4TnA6B57dZ4OsW1G6xV6L0in69rNNXskh1a8Yh42R1jc/Qkt8uDLLghwAQ==" length="21949946" />
     </item>
   </channel>
 </rss>
