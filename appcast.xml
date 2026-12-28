@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.129</title>
-      <pubDate>Sun, 27 Dec 2026 22:48:47 +0000</pubDate>
-      <sparkle:version>204</sparkle:version>
-      <sparkle:shortVersionString>0.6.129</sparkle:shortVersionString>
+      <title>Kairos 0.6.130</title>
+      <pubDate>Mon, 28 Dec 2026 12:46:23 +0000</pubDate>
+      <sparkle:version>208</sparkle:version>
+      <sparkle:shortVersionString>0.6.130</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Codex answers from your phone now queue even when the question isn’t in front on your Mac. You can answer multiple open questions one at a time.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Telefondan seçtiğin Codex yanıtları artık soru Mac’te ön planda olmasa da sıraya eklenir. Birden fazla açık soruyu tek tek yanıtlayabilirsin.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.129/Kairos-0.6.129.zip" type="application/octet-stream" sparkle:edSignature="nEQsKC67C9G+I9dtAGI5dkl7ngnsPt28BbhdLV4GJMo9dDCUGICoZzcM9ewKGJueK+pf42F9cDM6+v1IX95JAg==" length="22525553" />
+      <description xml:lang="en"><![CDATA[<p>Scrolling through long chats in the Deck is smoother. New replies preserve your reading position, and reversing a vertical trackpad gesture no longer drags the card sideways.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Deste’de uzun sohbetleri yukarı aşağı kaydırmak daha akıcı. Eski mesajları okurken yeni yanıt gelirse yerin korunur. Trackpad’de kaydırma yönünü değiştirdiğinde kart yanlışlıkla yana sürüklenmez.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.130/Kairos-0.6.130.zip" type="application/octet-stream" sparkle:edSignature="Gcw2t2TNrKB5QJqU9Boe3u1JXqt1uowCv1EVT/vMua48dfjR5oynlzgfE+nrlrI8veHy6mVYfv/asg2/ZRB9Dw==" length="22509686" />
     </item>
   </channel>
 </rss>
