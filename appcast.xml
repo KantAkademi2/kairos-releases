@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.131</title>
-      <pubDate>Mon, 28 Dec 2026 17:00:50 +0000</pubDate>
-      <sparkle:version>209</sparkle:version>
-      <sparkle:shortVersionString>0.6.131</sparkle:shortVersionString>
+      <title>Kairos 0.6.132</title>
+      <pubDate>Mon, 28 Dec 2026 17:28:21 +0000</pubDate>
+      <sparkle:version>210</sparkle:version>
+      <sparkle:shortVersionString>0.6.132</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Apply a summary with Claude still open. After you confirm, Kairos takes over only the selected idle chat. Running tasks, queued messages or pending approvals stop the handoff.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Claude açıkken de özet uygulayabilirsin. Kairos onayından sonra yalnızca boşta olduğunu doğruladığı sohbeti devralır. Çalışan işler, sıradaki mesajlar ve bekleyen izinler varsa devir durur.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.131/Kairos-0.6.131.zip" type="application/octet-stream" sparkle:edSignature="Okx7i8pl+iqv8akBv/8ZFl4cC3i3vSp9THLiFFlO7/1tOvqLY451Glrd/uef8jd0GLqCJjKlWHD5gBoLP1kQAg==" length="22642243" />
+      <description xml:lang="en"><![CDATA[<p>With auto-approval on, personal Claude API chats skip prompts for verified project reads. Open the Subscription or API menu to see your Console credits and when they were last checked.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Otomatik onay açıkken kişisel Claude API sohbetlerinde güvenli proje okumaları için tekrar izin istenmez. Abonelik veya API menüsünden Console’daki kredi bakiyeni ve son kontrol tarihini görebilirsin.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.132/Kairos-0.6.132.zip" type="application/octet-stream" sparkle:edSignature="jRqMzMqvSBIKurfGafVDE1/w81jMVqfjF9X7Vjrnpw9e/zXXWosNUgrqxE4KfcgYHbHoGYQxDxqN8eM5sn8YBg==" length="22797342" />
     </item>
   </channel>
 </rss>
