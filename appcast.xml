@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.132</title>
-      <pubDate>Mon, 28 Dec 2026 17:28:21 +0000</pubDate>
-      <sparkle:version>210</sparkle:version>
-      <sparkle:shortVersionString>0.6.132</sparkle:shortVersionString>
+      <title>Kairos 0.6.133</title>
+      <pubDate>Wed, 30 Dec 2026 23:47:01 +0000</pubDate>
+      <sparkle:version>211</sparkle:version>
+      <sparkle:shortVersionString>0.6.133</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>With auto-approval on, personal Claude API chats skip prompts for verified project reads. Open the Subscription or API menu to see your Console credits and when they were last checked.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Otomatik onay açıkken kişisel Claude API sohbetlerinde güvenli proje okumaları için tekrar izin istenmez. Abonelik veya API menüsünden Console’daki kredi bakiyeni ve son kontrol tarihini görebilirsin.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.132/Kairos-0.6.132.zip" type="application/octet-stream" sparkle:edSignature="jRqMzMqvSBIKurfGafVDE1/w81jMVqfjF9X7Vjrnpw9e/zXXWosNUgrqxE4KfcgYHbHoGYQxDxqN8eM5sn8YBg==" length="22797342" />
+      <description xml:lang="en"><![CDATA[<p>If you use more than one Claude account, chats now open in the account you're signed in to</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Birden fazla Claude hesabı kullananlarda sohbetler artık açık olan hesapta açılıyor</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.133/Kairos-0.6.133.zip" type="application/octet-stream" sparkle:edSignature="LuOfwfuGOF2WxDyWKOzgKE16IJHCVEEtOlmgdsdtXEjFfUm0ccynS+meP30jHhQqsVDsF5s4HBACBjipFr4XCg==" length="22810995" />
     </item>
   </channel>
 </rss>
