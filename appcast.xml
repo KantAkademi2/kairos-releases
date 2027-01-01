@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.135</title>
-      <pubDate>Fri, 01 Jan 2027 11:26:08 +0000</pubDate>
-      <sparkle:version>213</sparkle:version>
-      <sparkle:shortVersionString>0.6.135</sparkle:shortVersionString>
+      <title>Kairos 0.6.134</title>
+      <pubDate>Thu, 31 Dec 2026 13:26:17 +0000</pubDate>
+      <sparkle:version>212</sparkle:version>
+      <sparkle:shortVersionString>0.6.134</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Team: what you send while a teammate's Kairos is closed waits encrypted and arrives when they open it. Kairos keeps running when you close its window and can start with your Mac.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Ekip: arkadaşının Kairos'u kapalıyken yazdıkların şifreli bekliyor, açınca alıyor. Pencereyi kapatınca Kairos arkada çalışmaya devam ediyor ve Mac açılınca kendisi başlayabiliyor.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.135/Kairos-0.6.135.zip" type="application/octet-stream" sparkle:edSignature="MYX0xsAYgyhZmjjM0yp6RrAsDYHZ9eGDWvfLSSxUUKoJvOyx45JZescbjFAUi17Y6xq86DGskC8zFe6YRYqBBQ==" length="23180066" />
+      <description xml:lang="en"><![CDATA[<p>Answer questions and permissions, and continue chats that are open in Claude, right from your phone.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Claude’da açık sohbetlerin sorularını, izinlerini ve devamını artık telefondan yanıtlayabilirsin.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.134/Kairos-0.6.134.zip" type="application/octet-stream" sparkle:edSignature="6XdXyGO46Knj9j1MCMvf5LXz0v4tJFpGrvs+QcG9Ydo2Ny+HEZhS368jPhiNIChU5dFXZUWaA036bPgeMiL4Dg==" length="22983360" />
     </item>
   </channel>
 </rss>
