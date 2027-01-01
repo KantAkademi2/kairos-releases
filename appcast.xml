@@ -4,14 +4,14 @@
     <title>Kairos</title>
     <link>https://github.com/KantAkademi2/kairos-releases</link>
     <item>
-      <title>Kairos 0.6.136</title>
-      <pubDate>Fri, 01 Jan 2027 11:50:01 +0000</pubDate>
-      <sparkle:version>214</sparkle:version>
-      <sparkle:shortVersionString>0.6.136</sparkle:shortVersionString>
+      <title>Kairos 0.6.137</title>
+      <pubDate>Fri, 01 Jan 2027 12:41:23 +0000</pubDate>
+      <sparkle:version>215</sparkle:version>
+      <sparkle:shortVersionString>0.6.137</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<p>Team: what you send while a teammate's Kairos is closed waits encrypted and arrives when they open it. Kairos keeps running when you close its window and can start with your Mac.</p>]]></description>
-      <description xml:lang="tr"><![CDATA[<p>Ekip: arkadaşının Kairos'u kapalıyken yazdıkların şifreli bekliyor, açınca alıyor. Pencereyi kapatınca Kairos arkada çalışmaya devam ediyor ve Mac açılınca kendisi başlayabiliyor.</p>]]></description>
-      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.136/Kairos-0.6.136.zip" type="application/octet-stream" sparkle:edSignature="pjMkRizEdwp+sBgxKKVasBB+NaiOoUdr6KGeYBut9H/JgXKyLQGNhkhBCIsHvoltRnjRaI16/0drBzURXRTbAQ==" length="23176170" />
+      <description xml:lang="en"><![CDATA[<p>Team: one PR is now one task. Writing about it again adds to the task there is and tells you where it stands, instead of starting another. You can still start a separate one.</p>]]></description>
+      <description xml:lang="tr"><![CDATA[<p>Ekip: aynı PR artık tek iş. Tekrar yazınca yeni iş açılmıyor, mesajın var olan işe ekleniyor ve nerede olduğunu hemen öğreniyorsun. İstersen yine ayrı bir iş açabilirsin.</p>]]></description>
+      <enclosure url="https://github.com/KantAkademi2/kairos-releases/releases/download/v0.6.137/Kairos-0.6.137.zip" type="application/octet-stream" sparkle:edSignature="zLfk0u7YfJe3lEO3oMI2i2R/YOI2aLQwKjNX/0JJedVAc7hFTRQMyH/DaPdQC7a869bFnd4TS8cQLLV/QEaeDA==" length="23254406" />
     </item>
   </channel>
 </rss>
